@@ -10346,5 +10346,57 @@
         "raw_value": -2.28539371989103
       }
     }
+  },
+  {
+    "score": 47.1714285714286,
+    "rating": "neutral",
+    "timestamp": "2026-12-03T21:20:01Z",
+    "previous_close": 32.4285714285714,
+    "previous_1_week": 21.3428571428571,
+    "previous_1_month": 23.5428571428571,
+    "previous_1_year": 24.771428571428572,
+    "subindicators": {
+      "market_momentum_sp500": {
+        "score": 13.0,
+        "rating": "extreme fear"
+      },
+      "market_momentum_sp125": {
+        "score": 13.0,
+        "rating": "extreme fear"
+      },
+      "stock_price_strength": {
+        "score": 31.4,
+        "rating": "fear",
+        "raw_value": -6.7346887969362195
+      },
+      "stock_price_breadth": {
+        "score": 52.6,
+        "rating": "neutral",
+        "raw_value": 570.793101544098
+      },
+      "put_call_options": {
+        "score": 68.0,
+        "rating": "greed",
+        "raw_value": 0.744623566289387
+      },
+      "market_volatility_vix": {
+        "score": 50.0,
+        "rating": "neutral"
+      },
+      "market_volatility_vix_50": {
+        "score": 50.0,
+        "rating": "neutral"
+      },
+      "junk_bond_demand": {
+        "score": 31.2,
+        "rating": "fear",
+        "raw_value": 1.2456348705976699
+      },
+      "safe_haven_demand": {
+        "score": 84.0,
+        "rating": "extreme greed",
+        "raw_value": 2.5239999684499597
+      }
+    }
   }
 ]
