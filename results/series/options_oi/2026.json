@@ -174,5 +174,27 @@
     "pc_oi_ratio": 1.021836149998219,
     "total_oi": 397309,
     "oi_null_share": 0.0
+  },
+  {
+    "date": "2026-12-03",
+    "expiry_kind": "monthly",
+    "expiry": "2026-12-18",
+    "max_pain": 735.0,
+    "call_wall": 800.0,
+    "put_floor": 480.0,
+    "pc_oi_ratio": 1.7253577322980822,
+    "total_oi": 3452862,
+    "oi_null_share": 0.0
+  },
+  {
+    "date": "2026-12-03",
+    "expiry_kind": "nearest",
+    "expiry": "2026-12-03",
+    "max_pain": 738.0,
+    "call_wall": 750.0,
+    "put_floor": 635.0,
+    "pc_oi_ratio": 1.1900166481303667,
+    "total_oi": 317029,
+    "oi_null_share": 0.0
   }
 ]
