@@ -2848,5 +2848,61 @@
       ]
     },
     "turnover": 0.12
+  },
+  {
+    "rank_date": "2026-11-27",
+    "trade_date": "2026-11-30",
+    "reason": "scheduled_weekly",
+    "long": {
+      "entered": [
+        {
+          "ticker": "AI.PA",
+          "rank": 21,
+          "score": 72.05533961428074
+        },
+        {
+          "ticker": "TSM",
+          "rank": 22,
+          "score": 71.97144277286777
+        },
+        {
+          "ticker": "PANW",
+          "rank": 23,
+          "score": 71.10427831003405
+        },
+        {
+          "ticker": "GILD",
+          "rank": 24,
+          "score": 70.99735859833585
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "ADI",
+          "rank": 37,
+          "score": 64.86850475697948
+        },
+        {
+          "ticker": "JNJ",
+          "rank": 27,
+          "score": 70.00246456571729
+        },
+        {
+          "ticker": "FIX",
+          "rank": 28,
+          "score": 69.42314568126251
+        },
+        {
+          "ticker": "9983.T",
+          "rank": 29,
+          "score": 69.30640404687345
+        }
+      ]
+    },
+    "short": {
+      "entered": [],
+      "exited": []
+    },
+    "turnover": 0.16
   }
 ]

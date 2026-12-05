@@ -1814,5 +1814,73 @@
       ]
     },
     "turnover": 0.36
+  },
+  {
+    "rank_date": "2026-11-29",
+    "trade_date": "2026-11-30",
+    "reason": "scheduled_weekly",
+    "long": {
+      "entered": [
+        {
+          "ticker": "BPAC11.SA",
+          "rank": 13,
+          "score": 65.5
+        },
+        {
+          "ticker": "RHHBY",
+          "rank": 21,
+          "score": 64.2
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "BAYN.DE",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "SUZB3.SA",
+          "rank": null,
+          "score": null
+        }
+      ]
+    },
+    "short": {
+      "entered": [
+        {
+          "ticker": "006400.KS",
+          "rank": -1,
+          "score": 30.0
+        },
+        {
+          "ticker": "NKE",
+          "rank": -17,
+          "score": 30.3
+        },
+        {
+          "ticker": "SNPS",
+          "rank": -20,
+          "score": 30.2
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "035720.KS",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "6501.T",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "AIR.PA",
+          "rank": null,
+          "score": null
+        }
+      ]
+    },
+    "turnover": 0.2
   }
 ]

@@ -4782,5 +4782,213 @@
         "score": 5.2
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "eligible": 310,
+    "best": [
+      {
+        "ticker": "000660.KS",
+        "score": 74.0
+      },
+      {
+        "ticker": "002001.SZ",
+        "score": 66.6
+      },
+      {
+        "ticker": "005930.KS",
+        "score": 76.5
+      },
+      {
+        "ticker": "2371.T",
+        "score": 68.3
+      },
+      {
+        "ticker": "2603.TW",
+        "score": 70.2
+      },
+      {
+        "ticker": "6098.T",
+        "score": 66.2
+      },
+      {
+        "ticker": "6861.T",
+        "score": 68.8
+      },
+      {
+        "ticker": "ABBV",
+        "score": 65.8
+      },
+      {
+        "ticker": "AMAT",
+        "score": 63.3
+      },
+      {
+        "ticker": "B3SA3.SA",
+        "score": 64.8
+      },
+      {
+        "ticker": "BESIY",
+        "score": 64.8
+      },
+      {
+        "ticker": "BMY",
+        "score": 66.1
+      },
+      {
+        "ticker": "BPAC11.SA",
+        "score": 65.5
+      },
+      {
+        "ticker": "COP",
+        "score": 70.4
+      },
+      {
+        "ticker": "ENI.MI",
+        "score": 65.2
+      },
+      {
+        "ticker": "EVVTY",
+        "score": 67.7
+      },
+      {
+        "ticker": "GMEXICOB.MX",
+        "score": 74.4
+      },
+      {
+        "ticker": "ITUB4.SA",
+        "score": 64.6
+      },
+      {
+        "ticker": "KO",
+        "score": 64.2
+      },
+      {
+        "ticker": "REGN",
+        "score": 72.2
+      },
+      {
+        "ticker": "RHHBY",
+        "score": 64.2
+      },
+      {
+        "ticker": "SAIC",
+        "score": 66.6
+      },
+      {
+        "ticker": "SEZL",
+        "score": 75.3
+      },
+      {
+        "ticker": "TTE.PA",
+        "score": 69.1
+      },
+      {
+        "ticker": "TXN",
+        "score": 72.1
+      }
+    ],
+    "worst": [
+      {
+        "ticker": "006400.KS",
+        "score": 30.0
+      },
+      {
+        "ticker": "035420.KS",
+        "score": 25.6
+      },
+      {
+        "ticker": "051910.KS",
+        "score": 26.8
+      },
+      {
+        "ticker": "3382.T",
+        "score": 28.4
+      },
+      {
+        "ticker": "373220.KS",
+        "score": 8.2
+      },
+      {
+        "ticker": "6594.T",
+        "score": 28.3
+      },
+      {
+        "ticker": "9984.T",
+        "score": 20.3
+      },
+      {
+        "ticker": "BA",
+        "score": 6.7
+      },
+      {
+        "ticker": "CSNA3.SA",
+        "score": 6.1
+      },
+      {
+        "ticker": "CWEN",
+        "score": 20.8
+      },
+      {
+        "ticker": "DG.PA",
+        "score": 29.4
+      },
+      {
+        "ticker": "DLR",
+        "score": 18.1
+      },
+      {
+        "ticker": "EL.PA",
+        "score": 26.2
+      },
+      {
+        "ticker": "GE",
+        "score": 24.1
+      },
+      {
+        "ticker": "LPX",
+        "score": 26.4
+      },
+      {
+        "ticker": "MELI",
+        "score": 29.3
+      },
+      {
+        "ticker": "NKE",
+        "score": 30.3
+      },
+      {
+        "ticker": "PLD",
+        "score": 20.9
+      },
+      {
+        "ticker": "PRSO",
+        "score": 28.2
+      },
+      {
+        "ticker": "SNPS",
+        "score": 30.2
+      },
+      {
+        "ticker": "TSLA",
+        "score": 11.5
+      },
+      {
+        "ticker": "UBER",
+        "score": 24.6
+      },
+      {
+        "ticker": "VNA.DE",
+        "score": 22.6
+      },
+      {
+        "ticker": "WMT",
+        "score": 30.2
+      },
+      {
+        "ticker": "WTF",
+        "score": 5.2
+      }
+    ]
   }
 ]

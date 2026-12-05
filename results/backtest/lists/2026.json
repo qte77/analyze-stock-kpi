@@ -9774,5 +9774,213 @@
         "score": 21.8
       }
     ]
+  },
+  {
+    "date": "2026-11-27",
+    "eligible": 265,
+    "best": [
+      {
+        "ticker": "2371.T",
+        "score": 94.4
+      },
+      {
+        "ticker": "6098.T",
+        "score": 94.1
+      },
+      {
+        "ticker": "2454.TW",
+        "score": 90.7
+      },
+      {
+        "ticker": "EVVTY",
+        "score": 82.0
+      },
+      {
+        "ticker": "VRTX",
+        "score": 79.3
+      },
+      {
+        "ticker": "6857.T",
+        "score": 79.1
+      },
+      {
+        "ticker": "PG",
+        "score": 79.0
+      },
+      {
+        "ticker": "ASML.AS",
+        "score": 78.0
+      },
+      {
+        "ticker": "6861.T",
+        "score": 77.9
+      },
+      {
+        "ticker": "V",
+        "score": 77.4
+      },
+      {
+        "ticker": "ODFL",
+        "score": 76.9
+      },
+      {
+        "ticker": "ABEV3.SA",
+        "score": 76.2
+      },
+      {
+        "ticker": "ASML",
+        "score": 75.7
+      },
+      {
+        "ticker": "REGN",
+        "score": 74.5
+      },
+      {
+        "ticker": "MNST",
+        "score": 74.4
+      },
+      {
+        "ticker": "2379.TW",
+        "score": 74.3
+      },
+      {
+        "ticker": "8035.T",
+        "score": 73.3
+      },
+      {
+        "ticker": "MPWR",
+        "score": 73.0
+      },
+      {
+        "ticker": "COST",
+        "score": 72.4
+      },
+      {
+        "ticker": "KO",
+        "score": 72.1
+      },
+      {
+        "ticker": "AI.PA",
+        "score": 72.1
+      },
+      {
+        "ticker": "TSM",
+        "score": 72.0
+      },
+      {
+        "ticker": "PANW",
+        "score": 71.1
+      },
+      {
+        "ticker": "GILD",
+        "score": 71.0
+      },
+      {
+        "ticker": "AMD",
+        "score": 70.8
+      }
+    ],
+    "worst": [
+      {
+        "ticker": "CSNA3.SA",
+        "score": 4.1
+      },
+      {
+        "ticker": "FLR",
+        "score": 9.6
+      },
+      {
+        "ticker": "KER.PA",
+        "score": 9.8
+      },
+      {
+        "ticker": "BA",
+        "score": 12.1
+      },
+      {
+        "ticker": "KLBN11.SA",
+        "score": 12.4
+      },
+      {
+        "ticker": "JBS",
+        "score": 15.5
+      },
+      {
+        "ticker": "LOW",
+        "score": 15.8
+      },
+      {
+        "ticker": "CCI",
+        "score": 16.3
+      },
+      {
+        "ticker": "AIR.PA",
+        "score": 16.8
+      },
+      {
+        "ticker": "SZU.DE",
+        "score": 16.9
+      },
+      {
+        "ticker": "STLAM.MI",
+        "score": 17.0
+      },
+      {
+        "ticker": "MBG.DE",
+        "score": 17.1
+      },
+      {
+        "ticker": "VOW3.DE",
+        "score": 17.4
+      },
+      {
+        "ticker": "NKE",
+        "score": 18.0
+      },
+      {
+        "ticker": "CWEN",
+        "score": 18.1
+      },
+      {
+        "ticker": "VNA.DE",
+        "score": 18.1
+      },
+      {
+        "ticker": "AXIA3.SA",
+        "score": 18.1
+      },
+      {
+        "ticker": "KR",
+        "score": 19.7
+      },
+      {
+        "ticker": "TXT",
+        "score": 20.1
+      },
+      {
+        "ticker": "RENT3.SA",
+        "score": 20.4
+      },
+      {
+        "ticker": "ORLY",
+        "score": 20.8
+      },
+      {
+        "ticker": "015760.KS",
+        "score": 21.2
+      },
+      {
+        "ticker": "MELI",
+        "score": 21.3
+      },
+      {
+        "ticker": "TMRAY",
+        "score": 21.7
+      },
+      {
+        "ticker": "MCD",
+        "score": 21.8
+      }
+    ]
   }
 ]
