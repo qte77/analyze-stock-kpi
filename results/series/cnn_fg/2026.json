@@ -10400,12 +10400,12 @@
     }
   },
   {
-    "score": 39.8285714285714,
+    "score": 39.8571428571429,
     "rating": "fear",
-    "timestamp": "2026-12-04T21:20:01Z",
-    "previous_close": 47.1142857142857,
-    "previous_1_week": 29.4571428571429,
-    "previous_1_month": 34.1714285714286,
+    "timestamp": "2026-12-04T23:59:54Z",
+    "previous_close": 47.2,
+    "previous_1_week": 29.4857142857143,
+    "previous_1_month": 34.2571428571429,
     "previous_1_year": 36.02857142857143,
     "subindicators": {
       "market_momentum_sp500": {
@@ -10427,9 +10427,9 @@
         "raw_value": 602.352238705961
       },
       "put_call_options": {
-        "score": 50.2,
+        "score": 50.4,
         "rating": "neutral",
-        "raw_value": 0.771245358183695
+        "raw_value": 0.771245720786707
       },
       "market_volatility_vix": {
         "score": 50.0,
