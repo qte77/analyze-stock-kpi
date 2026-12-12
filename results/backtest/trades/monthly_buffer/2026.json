@@ -644,5 +644,63 @@
       ]
     },
     "turnover": 0.28
+  },
+  {
+    "rank_date": "2026-12-04",
+    "trade_date": "2026-12-07",
+    "reason": "buffer_exit",
+    "long": {
+      "entered": [
+        {
+          "ticker": "PANW",
+          "rank": 11,
+          "score": 77.34381105828275
+        },
+        {
+          "ticker": "4452.T",
+          "rank": 14,
+          "score": 75.11978150014797
+        },
+        {
+          "ticker": "AI.PA",
+          "rank": 16,
+          "score": 74.19487320616638
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "GOOGL",
+          "rank": 44,
+          "score": 64.65176482075418
+        },
+        {
+          "ticker": "GOOG",
+          "rank": 43,
+          "score": 64.65176482075418
+        },
+        {
+          "ticker": "ADI",
+          "rank": 49,
+          "score": 63.65356314403547
+        }
+      ]
+    },
+    "short": {
+      "entered": [
+        {
+          "ticker": "SZU.DE",
+          "rank": -14,
+          "score": 18.192384633507583
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "NET",
+          "rank": -47,
+          "score": 28.975124699550957
+        }
+      ]
+    },
+    "turnover": 0.16
   }
 ]

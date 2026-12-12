@@ -2904,5 +2904,53 @@
       "exited": []
     },
     "turnover": 0.16
+  },
+  {
+    "rank_date": "2026-12-04",
+    "trade_date": "2026-12-07",
+    "reason": "scheduled_weekly",
+    "long": {
+      "entered": [
+        {
+          "ticker": "4452.T",
+          "rank": 14,
+          "score": 75.11978150014797
+        },
+        {
+          "ticker": "FDS",
+          "rank": 20,
+          "score": 73.55930638468463
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "2379.TW",
+          "rank": 29,
+          "score": 70.50875080153999
+        },
+        {
+          "ticker": "GILD",
+          "rank": 26,
+          "score": 71.99291216934033
+        }
+      ]
+    },
+    "short": {
+      "entered": [
+        {
+          "ticker": "005380.KS",
+          "rank": -24,
+          "score": 21.745737490925524
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "KR",
+          "rank": -28,
+          "score": 23.981199737398967
+        }
+      ]
+    },
+    "turnover": 0.12
   }
 ]

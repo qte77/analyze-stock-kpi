@@ -924,5 +924,273 @@
       ]
     },
     "turnover": 0.64
+  },
+  {
+    "rank_date": "2026-12-06",
+    "trade_date": "2026-12-07",
+    "reason": "scheduled_monthly",
+    "long": {
+      "entered": [
+        {
+          "ticker": "032830.KS",
+          "rank": 3,
+          "score": 72.5
+        },
+        {
+          "ticker": "2371.T",
+          "rank": 4,
+          "score": 70.5
+        },
+        {
+          "ticker": "2603.TW",
+          "rank": 5,
+          "score": 72.0
+        },
+        {
+          "ticker": "4452.T",
+          "rank": 6,
+          "score": 66.7
+        },
+        {
+          "ticker": "6861.T",
+          "rank": 7,
+          "score": 75.0
+        },
+        {
+          "ticker": "ALV.DE",
+          "rank": 9,
+          "score": 69.2
+        },
+        {
+          "ticker": "CS.PA",
+          "rank": 13,
+          "score": 67.8
+        },
+        {
+          "ticker": "EVVTY",
+          "rank": 14,
+          "score": 68.3
+        },
+        {
+          "ticker": "G.MI",
+          "rank": 15,
+          "score": 67.2
+        },
+        {
+          "ticker": "GILD",
+          "rank": 16,
+          "score": 68.0
+        },
+        {
+          "ticker": "KO",
+          "rank": 18,
+          "score": 69.4
+        },
+        {
+          "ticker": "MO",
+          "rank": 19,
+          "score": 72.9
+        },
+        {
+          "ticker": "TTE.PA",
+          "rank": 25,
+          "score": 71.1
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "002001.SZ",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "033780.KS",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "6098.T",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "8316.T",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "ABBV",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "B3SA3.SA",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "ENI.MI",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "LLY",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "MNST",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "RHHBY",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "SUZB3.SA",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "TXN",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "VRTX",
+          "rank": null,
+          "score": null
+        }
+      ]
+    },
+    "short": {
+      "entered": [
+        {
+          "ticker": "005490.KS",
+          "rank": -1,
+          "score": 32.4
+        },
+        {
+          "ticker": "006400.KS",
+          "rank": -2,
+          "score": 29.4
+        },
+        {
+          "ticker": "035720.KS",
+          "rank": -3,
+          "score": 30.8
+        },
+        {
+          "ticker": "6501.T",
+          "rank": -6,
+          "score": 32.8
+        },
+        {
+          "ticker": "9433.T",
+          "rank": -7,
+          "score": 28.3
+        },
+        {
+          "ticker": "AIR.PA",
+          "rank": -9,
+          "score": 32.9
+        },
+        {
+          "ticker": "CWEN",
+          "rank": -12,
+          "score": 24.0
+        },
+        {
+          "ticker": "DSDVY",
+          "rank": -14,
+          "score": 29.0
+        },
+        {
+          "ticker": "KER.PA",
+          "rank": -17,
+          "score": 31.2
+        },
+        {
+          "ticker": "PRSO",
+          "rank": -21,
+          "score": 26.7
+        },
+        {
+          "ticker": "SNPS",
+          "rank": -22,
+          "score": 30.1
+        },
+        {
+          "ticker": "WMT",
+          "rank": -24,
+          "score": 26.4
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "035420.KS",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "6594.T",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "COST",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "DG.PA",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "DIS",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "DKILY",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "ETN",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "NET",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "O",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "UBER",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "VNA.DE",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "VOW3.DE",
+          "rank": null,
+          "score": null
+        }
+      ]
+    },
+    "turnover": 1.0
   }
 ]

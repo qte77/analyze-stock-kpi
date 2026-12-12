@@ -1882,5 +1882,213 @@
       ]
     },
     "turnover": 0.2
+  },
+  {
+    "rank_date": "2026-12-06",
+    "trade_date": "2026-12-07",
+    "reason": "scheduled_weekly",
+    "long": {
+      "entered": [
+        {
+          "ticker": "032830.KS",
+          "rank": 3,
+          "score": 72.5
+        },
+        {
+          "ticker": "4452.T",
+          "rank": 6,
+          "score": 66.7
+        },
+        {
+          "ticker": "8035.T",
+          "rank": 8,
+          "score": 66.5
+        },
+        {
+          "ticker": "ALV.DE",
+          "rank": 9,
+          "score": 69.2
+        },
+        {
+          "ticker": "AMGN",
+          "rank": 10,
+          "score": 68.8
+        },
+        {
+          "ticker": "CS.PA",
+          "rank": 13,
+          "score": 67.8
+        },
+        {
+          "ticker": "G.MI",
+          "rank": 15,
+          "score": 67.2
+        },
+        {
+          "ticker": "GILD",
+          "rank": 16,
+          "score": 68.0
+        },
+        {
+          "ticker": "MO",
+          "rank": 19,
+          "score": 72.9
+        },
+        {
+          "ticker": "MRK",
+          "rank": 20,
+          "score": 70.1
+        },
+        {
+          "ticker": "PETR3.SA",
+          "rank": 21,
+          "score": 71.6
+        },
+        {
+          "ticker": "PETR4.SA",
+          "rank": 22,
+          "score": 70.1
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "002001.SZ",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "6098.T",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "ABBV",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "AMAT",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "B3SA3.SA",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "BESIY",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "BPAC11.SA",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "ENI.MI",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "ITUB4.SA",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "RHHBY",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "SAIC",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "TXN",
+          "rank": null,
+          "score": null
+        }
+      ]
+    },
+    "short": {
+      "entered": [
+        {
+          "ticker": "005490.KS",
+          "rank": -1,
+          "score": 32.4
+        },
+        {
+          "ticker": "035720.KS",
+          "rank": -3,
+          "score": 30.8
+        },
+        {
+          "ticker": "6501.T",
+          "rank": -6,
+          "score": 32.8
+        },
+        {
+          "ticker": "9433.T",
+          "rank": -7,
+          "score": 28.3
+        },
+        {
+          "ticker": "AIR.PA",
+          "rank": -9,
+          "score": 32.9
+        },
+        {
+          "ticker": "DSDVY",
+          "rank": -14,
+          "score": 29.0
+        },
+        {
+          "ticker": "KER.PA",
+          "rank": -17,
+          "score": 31.2
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "035420.KS",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "3382.T",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "6594.T",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "DG.PA",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "NKE",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "UBER",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "VNA.DE",
+          "rank": null,
+          "score": null
+        }
+      ]
+    },
+    "turnover": 0.76
   }
 ]
