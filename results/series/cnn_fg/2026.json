@@ -10660,9 +10660,9 @@
     }
   },
   {
-    "score": 24.4285714285714,
+    "score": 24.4571428571429,
     "rating": "extreme fear",
-    "timestamp": "2026-12-11T21:18:34Z",
+    "timestamp": "2026-12-11T23:59:50Z",
     "previous_close": 24.1142857142857,
     "previous_1_week": 33.6571428571429,
     "previous_1_month": 35.9428571428571,
@@ -10687,9 +10687,9 @@
         "raw_value": 559.345783099045
       },
       "put_call_options": {
-        "score": 17.2,
+        "score": 17.4,
         "rating": "extreme fear",
-        "raw_value": 0.87119495511083
+        "raw_value": 0.871040215438986
       },
       "market_volatility_vix": {
         "score": 50.0,
