@@ -1,0 +1,7300 @@
+[
+  {
+    "ticker": "ABT",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 46.21262416666667,
+      "dividend": 24.745714285714286,
+      "growth": 24.642857142857142,
+      "big_call": 33.3016210952381,
+      "aaqs": 59.856312083333336,
+      "hgi": 34.64285714285714,
+      "screener_score": 37.67249948412699
+    },
+    "screener_score": 37.67249948412699,
+    "rank": null
+  },
+  {
+    "ticker": "ACN",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500",
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13",
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 73.59129416666667,
+      "dividend": 68.50857442857142,
+      "growth": 66.14285714285715,
+      "big_call": 69.83194713809525,
+      "aaqs": 61.37064708333334,
+      "hgi": 76.14285714285715,
+      "screener_score": 45.33137545642028
+    },
+    "screener_score": 45.33137545642028,
+    "rank": null
+  },
+  {
+    "ticker": "ADBE",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 93.274625,
+      "dividend": 0.0,
+      "growth": 41.85714285714286,
+      "big_call": 49.86699285714286,
+      "aaqs": 61.7873125,
+      "hgi": 51.85714285714286,
+      "screener_score": 52.550273571428576
+    },
+    "screener_score": 52.550273571428576,
+    "rank": null
+  },
+  {
+    "ticker": "AMT",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 58.225,
+      "dividend": 27.419999999999995,
+      "growth": 23.28571428571429,
+      "big_call": 38.501714285714286,
+      "aaqs": 58.2375,
+      "hgi": 33.28571428571429,
+      "screener_score": 41.22561184531794
+    },
+    "screener_score": 41.22561184531794,
+    "rank": null
+  },
+  {
+    "ticker": "AMZN",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500",
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13",
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 63.572375,
+      "dividend": 0.0,
+      "growth": 35.0,
+      "big_call": 35.92895,
+      "aaqs": 45.2861875,
+      "hgi": 45.0,
+      "screener_score": 36.21223123620084
+    },
+    "screener_score": 36.21223123620084,
+    "rank": null
+  },
+  {
+    "ticker": "ASML",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 98.88787500000001,
+      "dividend": 27.33142857142857,
+      "growth": 100.0,
+      "big_call": 77.75457857142858,
+      "aaqs": 65.2689375,
+      "hgi": 100.0,
+      "screener_score": 52.96302285967636
+    },
+    "screener_score": 52.96302285967636,
+    "rank": null
+  },
+  {
+    "ticker": "BESIY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 93.2915,
+      "dividend": 52.76,
+      "growth": 100.0,
+      "big_call": 83.1446,
+      "aaqs": 62.320750000000004,
+      "hgi": 100.0,
+      "screener_score": 58.018896834196426
+    },
+    "screener_score": 58.018896834196426,
+    "rank": null
+  },
+  {
+    "ticker": "BIP",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 30.739166666666666,
+      "dividend": 27.357142857142858,
+      "growth": 42.42857142857144,
+      "big_call": 33.23138095238096,
+      "aaqs": 42.34458333333333,
+      "hgi": 52.42857142857144,
+      "screener_score": 36.47056647987601
+    },
+    "screener_score": 36.47056647987601,
+    "rank": null
+  },
+  {
+    "ticker": "BLK",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 63.32041666666667,
+      "dividend": 64.07142857142857,
+      "growth": 60.35714285714287,
+      "big_call": 62.6567380952381,
+      "aaqs": 47.63520833333333,
+      "hgi": 70.35714285714286,
+      "screener_score": 46.15436500614314
+    },
+    "screener_score": 46.15436500614314,
+    "rank": null
+  },
+  {
+    "ticker": "BRK-B",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 62.500791666666665,
+      "dividend": 0.0,
+      "growth": 22.285714285714285,
+      "big_call": 31.686030952380953,
+      "aaqs": 67.52539583333333,
+      "hgi": 32.285714285714285,
+      "screener_score": 54.34790560113122
+    },
+    "screener_score": 54.34790560113122,
+    "rank": null
+  },
+  {
+    "ticker": "CCI",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 65.61666666666667,
+      "dividend": 35.42857142857142,
+      "growth": 15.92857142857143,
+      "big_call": 41.65380952380953,
+      "aaqs": 60.083333333333336,
+      "hgi": 25.92857142857143,
+      "screener_score": 32.609187121986864
+    },
+    "screener_score": 32.609187121986864,
+    "rank": null
+  },
+  {
+    "ticker": "CHD",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 61.77725,
+      "dividend": 45.207142857142856,
+      "growth": 42.642857142857146,
+      "big_call": 51.0659,
+      "aaqs": 70.08862500000001,
+      "hgi": 52.642857142857146,
+      "screener_score": 52.49485764950232
+    },
+    "screener_score": 52.49485764950232,
+    "rank": null
+  },
+  {
+    "ticker": "CL",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 67.21833416666666,
+      "dividend": 33.93285714285714,
+      "growth": 34.214285714285715,
+      "big_call": 47.33147652380952,
+      "aaqs": 76.28416708333333,
+      "hgi": 44.214285714285715,
+      "screener_score": 60.26555491441522
+    },
+    "screener_score": 60.26555491441522,
+    "rank": null
+  },
+  {
+    "ticker": "CLPBY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 60.861668333333334,
+      "dividend": 35.07142857142857,
+      "growth": 59.142857142857146,
+      "big_call": 52.608953047619046,
+      "aaqs": 66.85583416666667,
+      "hgi": 69.14285714285714,
+      "screener_score": 43.09084563492063
+    },
+    "screener_score": 43.09084563492063,
+    "rank": null
+  },
+  {
+    "ticker": "CPRT",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 78.60345833333334,
+      "dividend": 0.0,
+      "growth": 21.571428571428573,
+      "big_call": 37.91281190476191,
+      "aaqs": 65.10172916666667,
+      "hgi": 31.571428571428573,
+      "screener_score": 52.5141173015873
+    },
+    "screener_score": 52.5141173015873,
+    "rank": null
+  },
+  {
+    "ticker": "CVX",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 57.76804083333333,
+      "dividend": 73.88285714285715,
+      "growth": 89.14285714285714,
+      "big_call": 72.01493061904762,
+      "aaqs": 66.73402041666667,
+      "hgi": 99.14285714285714,
+      "screener_score": 59.29332253272548
+    },
+    "screener_score": 59.29332253272548,
+    "rank": null
+  },
+  {
+    "ticker": "CWEN",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 18.786126000000003,
+      "dividend": 44.78571428571427,
+      "growth": 29.78571428571429,
+      "big_call": 29.885878971428568,
+      "aaqs": 38.86806300000001,
+      "hgi": 39.78571428571429,
+      "screener_score": 23.233219809457577
+    },
+    "screener_score": 23.233219809457577,
+    "rank": -9
+  },
+  {
+    "ticker": "DANOY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 42.46679133333333,
+      "dividend": 51.05714285714286,
+      "growth": 38.42857142857143,
+      "big_call": 43.832430819047616,
+      "aaqs": 67.60839566666667,
+      "hgi": 48.42857142857143,
+      "screener_score": 39.050969253968255
+    },
+    "screener_score": 39.050969253968255,
+    "rank": null
+  },
+  {
+    "ticker": "DBOEY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 58.831875000000004,
+      "dividend": 44.97,
+      "growth": 54.28571428571429,
+      "big_call": 53.30946428571429,
+      "aaqs": 72.5159375,
+      "hgi": 64.28571428571429,
+      "screener_score": 56.26602398233317
+    },
+    "screener_score": 56.26602398233317,
+    "rank": null
+  },
+  {
+    "ticker": "DHR",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 50.42833375,
+      "dividend": 30.31285714285714,
+      "growth": 61.500000000000014,
+      "big_call": 47.715190642857145,
+      "aaqs": 55.314166875,
+      "hgi": 71.50000000000001,
+      "screener_score": 34.048106223159074
+    },
+    "screener_score": 34.048106223159074,
+    "rank": null
+  },
+  {
+    "ticker": "DKILY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 43.41724966666666,
+      "dividend": 27.659999999999997,
+      "growth": 57.071428571428584,
+      "big_call": 42.78632843809524,
+      "aaqs": 60.20862483333333,
+      "hgi": 57.071428571428584,
+      "screener_score": 38.878580904118216
+    },
+    "screener_score": 38.878580904118216,
+    "rank": null
+  },
+  {
+    "ticker": "DLR",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 37.49937583333334,
+      "dividend": 21.428571428571423,
+      "growth": 79.07142857142858,
+      "big_call": 45.14975033333334,
+      "aaqs": 43.22468791666667,
+      "hgi": 89.07142857142858,
+      "screener_score": 17.067368443172967
+    },
+    "screener_score": 17.067368443172967,
+    "rank": -6
+  },
+  {
+    "ticker": "DSDVY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 35.952708333333334,
+      "dividend": 24.534285714285716,
+      "growth": 69.21428571428572,
+      "big_call": 42.505654761904765,
+      "aaqs": 44.17635416666667,
+      "hgi": 69.21428571428572,
+      "screener_score": 29.18692277777778
+    },
+    "screener_score": 29.18692277777778,
+    "rank": -18
+  },
+  {
+    "ticker": "DTEGY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 46.00008416666667,
+      "dividend": 74.6057142857143,
+      "growth": 45.0,
+      "big_call": 54.281747952380954,
+      "aaqs": 64.75004208333334,
+      "hgi": 55.0,
+      "screener_score": 45.88612996031746
+    },
+    "screener_score": 45.88612996031746,
+    "rank": null
+  },
+  {
+    "ticker": "EVVTY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 97.446125,
+      "dividend": 0.0,
+      "growth": 33.5,
+      "big_call": 49.02845,
+      "aaqs": 84.7230625,
+      "hgi": 43.5,
+      "screener_score": 67.08947078191008
+    },
+    "screener_score": 67.08947078191008,
+    "rank": 19
+  },
+  {
+    "ticker": "FDS",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 78.56054166666667,
+      "dividend": 41.80571428571428,
+      "growth": 22.071428571428577,
+      "big_call": 50.587359523809525,
+      "aaqs": 71.93027083333334,
+      "hgi": 32.07142857142858,
+      "screener_score": 52.39091943445017
+    },
+    "screener_score": 52.39091943445017,
+    "rank": null
+  },
+  {
+    "ticker": "FTNT",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 96.881625,
+      "dividend": 0.0,
+      "growth": 70.85714285714286,
+      "big_call": 60.009792857142855,
+      "aaqs": 73.1158125,
+      "hgi": 80.85714285714286,
+      "screener_score": 55.275377401330736
+    },
+    "screener_score": 55.275377401330736,
+    "rank": null
+  },
+  {
+    "ticker": "FUPBY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 68.7475,
+      "dividend": 67.80142657142858,
+      "growth": 64.71428571428572,
+      "big_call": 67.25371368571429,
+      "aaqs": 66.22375,
+      "hgi": 74.71428571428572,
+      "screener_score": 51.50350281673134
+    },
+    "screener_score": 51.50350281673134,
+    "rank": null
+  },
+  {
+    "ticker": "GD",
+    "source_universes": [
+      "qte77-watchlist",
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 54.90579166666667,
+      "dividend": 49.114287714285716,
+      "growth": 49.0,
+      "big_call": 51.39660298095238,
+      "aaqs": 69.82789583333334,
+      "hgi": 59.0,
+      "screener_score": 46.50241546991515
+    },
+    "screener_score": 46.50241546991515,
+    "rank": null
+  },
+  {
+    "ticker": "GOOGL",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 93.46495833333333,
+      "dividend": 6.847142457142857,
+      "growth": 31.928571428571434,
+      "big_call": 49.01869749904762,
+      "aaqs": 66.80747916666667,
+      "hgi": 41.92857142857143,
+      "screener_score": 56.034756825396826
+    },
+    "screener_score": 56.034756825396826,
+    "rank": null
+  },
+  {
+    "ticker": "HII",
+    "source_universes": [
+      "qte77-watchlist",
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 43.2976675,
+      "dividend": 42.80142657142857,
+      "growth": 71.21428571428572,
+      "big_call": 51.523780685714286,
+      "aaqs": 67.57383375,
+      "hgi": 71.21428571428572,
+      "screener_score": 40.57134521326956
+    },
+    "screener_score": 40.57134521326956,
+    "rank": null
+  },
+  {
+    "ticker": "HOCPY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 97.59566666666666,
+      "dividend": 47.464285714285715,
+      "growth": 58.57142857142857,
+      "big_call": 70.84898095238094,
+      "aaqs": 82.54783333333333,
+      "hgi": 68.57142857142857,
+      "screener_score": 50.31029909517305
+    },
+    "screener_score": 50.31029909517305,
+    "rank": null
+  },
+  {
+    "ticker": "HRL",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 40.442292,
+      "dividend": 45.28571428571428,
+      "growth": 24.85714285714286,
+      "big_call": 37.219773942857145,
+      "aaqs": 64.221146,
+      "hgi": 24.85714285714286,
+      "screener_score": 43.888563047619044
+    },
+    "screener_score": 43.888563047619044,
+    "rank": null
+  },
+  {
+    "ticker": "JNJ",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 71.09245833333334,
+      "dividend": 34.66571128571429,
+      "growth": 18.500000000000004,
+      "big_call": 44.38669671904762,
+      "aaqs": 80.44622916666667,
+      "hgi": 28.500000000000004,
+      "screener_score": 55.655402487679666
+    },
+    "screener_score": 55.655402487679666,
+    "rank": null
+  },
+  {
+    "ticker": "KDP",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 39.568875000000006,
+      "dividend": 37.04857542857143,
+      "growth": 79.35714285714286,
+      "big_call": 50.74926548571429,
+      "aaqs": 60.609437500000006,
+      "hgi": 89.35714285714286,
+      "screener_score": 46.15146772816794
+    },
+    "screener_score": 46.15146772816794,
+    "rank": null
+  },
+  {
+    "ticker": "KLAC",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 88.517,
+      "dividend": 25.67285814285714,
+      "growth": 76.92857142857144,
+      "big_call": 66.18722887142857,
+      "aaqs": 56.4335,
+      "hgi": 86.92857142857144,
+      "screener_score": 59.78426817679832
+    },
+    "screener_score": 59.78426817679832,
+    "rank": null
+  },
+  {
+    "ticker": "KMB",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 56.7375,
+      "dividend": 37.59856742857142,
+      "growth": 64.0,
+      "big_call": 53.174570228571426,
+      "aaqs": 71.56875,
+      "hgi": 74.0,
+      "screener_score": 52.25532755253104
+    },
+    "screener_score": 52.25532755253104,
+    "rank": null
+  },
+  {
+    "ticker": "KR",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 44.40749975,
+      "dividend": 45.85285514285714,
+      "growth": 32.85714285714286,
+      "big_call": 41.3759993,
+      "aaqs": 63.378749875,
+      "hgi": 32.85714285714286,
+      "screener_score": 50.72212826612236
+    },
+    "screener_score": 50.72212826612236,
+    "rank": null
+  },
+  {
+    "ticker": "LIN",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 66.55312416666666,
+      "dividend": 50.90143157142857,
+      "growth": 27.642857142857146,
+      "big_call": 50.18453628095238,
+      "aaqs": 66.70156208333333,
+      "hgi": 37.642857142857146,
+      "screener_score": 51.67347602775532
+    },
+    "screener_score": 51.67347602775532,
+    "rank": null
+  },
+  {
+    "ticker": "LOW",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 56.49333333333334,
+      "dividend": 56.75285714285714,
+      "growth": 37.64285714285715,
+      "big_call": 50.916047619047625,
+      "aaqs": 59.34666666666667,
+      "hgi": 47.64285714285715,
+      "screener_score": 38.28557619047619
+    },
+    "screener_score": 38.28557619047619,
+    "rank": null
+  },
+  {
+    "ticker": "LRCX",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 96.642875,
+      "dividend": 21.682858142857143,
+      "growth": 100.0,
+      "big_call": 75.16200744285715,
+      "aaqs": 48.3214375,
+      "hgi": 100.0,
+      "screener_score": 57.964540727351135
+    },
+    "screener_score": 57.964540727351135,
+    "rank": null
+  },
+  {
+    "ticker": "LSCC",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 37.64541641666666,
+      "dividend": 0.0,
+      "growth": 100.0,
+      "big_call": 45.058166566666664,
+      "aaqs": 23.497708208333332,
+      "hgi": 100.0,
+      "screener_score": 34.65141918873136
+    },
+    "screener_score": 34.65141918873136,
+    "rank": null
+  },
+  {
+    "ticker": "LVMUY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 63.12258333333334,
+      "dividend": 66.08714285714285,
+      "growth": 27.071428571428577,
+      "big_call": 53.196604761904766,
+      "aaqs": 59.71129166666667,
+      "hgi": 37.07142857142858,
+      "screener_score": 42.22604682539683
+    },
+    "screener_score": 42.22604682539683,
+    "rank": null
+  },
+  {
+    "ticker": "MELI",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 34.701749500000005,
+      "dividend": 0.0,
+      "growth": 65.28571428571429,
+      "big_call": 33.46641408571429,
+      "aaqs": 32.52587475,
+      "hgi": 65.28571428571429,
+      "screener_score": 25.245835547619045
+    },
+    "screener_score": 25.245835547619045,
+    "rank": -11
+  },
+  {
+    "ticker": "MKKGY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 47.047000000000004,
+      "dividend": 61.072857142857146,
+      "growth": 18.42857142857143,
+      "big_call": 42.669228571428576,
+      "aaqs": 53.3985,
+      "hgi": 28.42857142857143,
+      "screener_score": 46.85427816084716
+    },
+    "screener_score": 46.85427816084716,
+    "rank": null
+  },
+  {
+    "ticker": "MO",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 100.0,
+      "dividend": 53.62143157142856,
+      "growth": 35.92857142857143,
+      "big_call": 66.8650009,
+      "aaqs": 88.275,
+      "hgi": 45.92857142857143,
+      "screener_score": 70.4703201749261
+    },
+    "screener_score": 70.4703201749261,
+    "rank": 12
+  },
+  {
+    "ticker": "MRK",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 58.03816666666667,
+      "dividend": 18.07142857142857,
+      "growth": 23.357142857142858,
+      "big_call": 35.643838095238095,
+      "aaqs": 75.51908333333333,
+      "hgi": 33.35714285714286,
+      "screener_score": 67.3560494517633
+    },
+    "screener_score": 67.3560494517633,
+    "rank": 18
+  },
+  {
+    "ticker": "MSCI",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 100.0,
+      "dividend": 51.18285914285714,
+      "growth": 47.71428571428572,
+      "big_call": 69.66914345714287,
+      "aaqs": 70.75,
+      "hgi": 57.71428571428572,
+      "screener_score": 46.49997441666652
+    },
+    "screener_score": 46.49997441666652,
+    "rank": null
+  },
+  {
+    "ticker": "MSFT",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500",
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13",
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 95.45520833333333,
+      "dividend": 25.357142857142858,
+      "growth": 65.07142857142858,
+      "big_call": 65.31065476190476,
+      "aaqs": 71.30260416666667,
+      "hgi": 75.07142857142858,
+      "screener_score": 47.57308682539683
+    },
+    "screener_score": 47.57308682539683,
+    "rank": null
+  },
+  {
+    "ticker": "NA.TO",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 51.379999999999995,
+      "dividend": 60.675714285714285,
+      "growth": 49.50000000000001,
+      "big_call": 53.60471428571429,
+      "aaqs": 46.239999999999995,
+      "hgi": 59.50000000000001,
+      "screener_score": 56.34248598070143
+    },
+    "screener_score": 56.34248598070143,
+    "rank": null
+  },
+  {
+    "ticker": "NEE",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 46.57491666666667,
+      "dividend": 66.10428571428571,
+      "growth": 65.42857142857143,
+      "big_call": 58.08982380952381,
+      "aaqs": 58.58745833333333,
+      "hgi": 75.42857142857143,
+      "screener_score": 40.02207805782419
+    },
+    "screener_score": 40.02207805782419,
+    "rank": null
+  },
+  {
+    "ticker": "NET",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 0.0,
+      "dividend": 0.0,
+      "growth": 84.57142857142858,
+      "big_call": 25.371428571428574,
+      "aaqs": 17.625,
+      "hgi": 84.57142857142858,
+      "screener_score": 28.049631651510097
+    },
+    "screener_score": 28.049631651510097,
+    "rank": -15
+  },
+  {
+    "ticker": "NVDA",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 98.185375,
+      "dividend": 11.161428571428573,
+      "growth": 100.0,
+      "big_call": 72.62257857142858,
+      "aaqs": 49.0926875,
+      "hgi": 100.0,
+      "screener_score": 60.60095142857143
+    },
+    "screener_score": 60.60095142857143,
+    "rank": null
+  },
+  {
+    "ticker": "NVO",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 92.282,
+      "dividend": 76.93143057142856,
+      "growth": 21.28571428571429,
+      "big_call": 66.37794345714285,
+      "aaqs": 87.51599999999999,
+      "hgi": 31.28571428571429,
+      "screener_score": 55.644577142857145
+    },
+    "screener_score": 55.644577142857145,
+    "rank": null
+  },
+  {
+    "ticker": "O",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 47.55366683333333,
+      "dividend": 39.99999999999999,
+      "growth": 52.85714285714286,
+      "big_call": 46.87860959047619,
+      "aaqs": 58.17683341666667,
+      "hgi": 62.85714285714286,
+      "screener_score": 34.93921863921695
+    },
+    "screener_score": 34.93921863921695,
+    "rank": null
+  },
+  {
+    "ticker": "ODFL",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 93.43316833333334,
+      "dividend": 25.57857142857143,
+      "growth": 58.57142857142858,
+      "big_call": 62.618267333333336,
+      "aaqs": 68.44158416666667,
+      "hgi": 68.57142857142858,
+      "screener_score": 49.85818443708811
+    },
+    "screener_score": 49.85818443708811,
+    "rank": null
+  },
+  {
+    "ticker": "ORLY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 78.30000000000001,
+      "dividend": 0.0,
+      "growth": 44.92857142857143,
+      "big_call": 44.798571428571435,
+      "aaqs": 75.975,
+      "hgi": 54.92857142857143,
+      "screener_score": 39.70601428571429
+    },
+    "screener_score": 39.70601428571429,
+    "rank": null
+  },
+  {
+    "ticker": "PANW",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 31.738208333333333,
+      "dividend": 0.0,
+      "growth": 71.78571428571429,
+      "big_call": 34.23099761904762,
+      "aaqs": 42.56910416666667,
+      "hgi": 71.78571428571429,
+      "screener_score": 34.31527777777778
+    },
+    "screener_score": 34.31527777777778,
+    "rank": null
+  },
+  {
+    "ticker": "PG",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 79.100459,
+      "dividend": 53.38,
+      "growth": 32.00000000000001,
+      "big_call": 57.254183600000005,
+      "aaqs": 81.2002295,
+      "hgi": 42.00000000000001,
+      "screener_score": 59.868950113450104
+    },
+    "screener_score": 59.868950113450104,
+    "rank": null
+  },
+  {
+    "ticker": "REGN",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 74.09154166666667,
+      "dividend": 10.751429571428575,
+      "growth": 79.85714285714286,
+      "big_call": 56.8191883952381,
+      "aaqs": 84.99577083333332,
+      "hgi": 89.85714285714286,
+      "screener_score": 75.10101248477156
+    },
+    "screener_score": 75.10101248477156,
+    "rank": 5
+  },
+  {
+    "ticker": "RHHBY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 86.17025,
+      "dividend": 54.98143357142857,
+      "growth": 22.214285714285715,
+      "big_call": 57.626815785714285,
+      "aaqs": 85.235125,
+      "hgi": 32.214285714285715,
+      "screener_score": 61.66220021780218
+    },
+    "screener_score": 61.66220021780218,
+    "rank": null
+  },
+  {
+    "ticker": "RICK",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 29.33037466666667,
+      "dividend": 31.188572428571423,
+      "growth": 67.07142857142857,
+      "big_call": 41.210150166666665,
+      "aaqs": 43.040187333333336,
+      "hgi": 77.07142857142857,
+      "screener_score": 39.55212424334555
+    },
+    "screener_score": 39.55212424334555,
+    "rank": null
+  },
+  {
+    "ticker": "RY.TO",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 53.424444333333334,
+      "dividend": 62.60142657142857,
+      "growth": 39.64285714285715,
+      "big_call": 52.043062847619055,
+      "aaqs": 53.437222166666665,
+      "hgi": 49.64285714285715,
+      "screener_score": 58.166874433114074
+    },
+    "screener_score": 58.166874433114074,
+    "rank": null
+  },
+  {
+    "ticker": "SAP",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 78.07720833333333,
+      "dividend": 47.09285914285714,
+      "growth": 47.571428571428584,
+      "big_call": 59.63016964761905,
+      "aaqs": 70.83860416666667,
+      "hgi": 57.571428571428584,
+      "screener_score": 41.33603015873016
+    },
+    "screener_score": 41.33603015873016,
+    "rank": null
+  },
+  {
+    "ticker": "SNPS",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 37.9144165,
+      "dividend": 0.0,
+      "growth": 25.642857142857146,
+      "big_call": 22.858623742857144,
+      "aaqs": 38.93220825,
+      "hgi": 35.642857142857146,
+      "screener_score": 28.384918144963823
+    },
+    "screener_score": 28.384918144963823,
+    "rank": -16
+  },
+  {
+    "ticker": "SZU.DE",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 23.761875000000003,
+      "dividend": 0.0,
+      "growth": 34.42857142857144,
+      "big_call": 19.83332142857143,
+      "aaqs": 61.8809375,
+      "hgi": 34.42857142857144,
+      "screener_score": 50.17291113733894
+    },
+    "screener_score": 50.17291113733894,
+    "rank": null
+  },
+  {
+    "ticker": "3382.T",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 27.1300825,
+      "dividend": 63.34856942857142,
+      "growth": 30.428571428571434,
+      "big_call": 38.985175257142856,
+      "aaqs": 61.34004125,
+      "hgi": 30.428571428571434,
+      "screener_score": 36.655129735122536
+    },
+    "screener_score": 36.655129735122536,
+    "rank": null
+  },
+  {
+    "ticker": "SWKS",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 35.76937466666667,
+      "dividend": 0.0,
+      "growth": 10.714285714285717,
+      "big_call": 17.522035580952384,
+      "aaqs": 30.834687333333335,
+      "hgi": 20.714285714285715,
+      "screener_score": 49.36043213635656
+    },
+    "screener_score": 49.36043213635656,
+    "rank": null
+  },
+  {
+    "ticker": "TMO",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 51.26891666666667,
+      "dividend": 11.6999995,
+      "growth": 41.28571428571429,
+      "big_call": 36.403280802380955,
+      "aaqs": 54.609458333333336,
+      "hgi": 51.28571428571429,
+      "screener_score": 43.57186064751589
+    },
+    "screener_score": 43.57186064751589,
+    "rank": null
+  },
+  {
+    "ticker": "TMRAY",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 45.09733383333334,
+      "dividend": 56.74428571428571,
+      "growth": 78.28571428571428,
+      "big_call": 58.547933533333335,
+      "aaqs": 41.04866691666667,
+      "hgi": 88.28571428571428,
+      "screener_score": 43.95527794444445
+    },
+    "screener_score": 43.95527794444445,
+    "rank": null
+  },
+  {
+    "ticker": "TMUS",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 45.39,
+      "dividend": 60.48285714285714,
+      "growth": 57.85714285714286,
+      "big_call": 53.658,
+      "aaqs": 63.97,
+      "hgi": 67.85714285714286,
+      "screener_score": 46.15498785714286
+    },
+    "screener_score": 46.15498785714286,
+    "rank": null
+  },
+  {
+    "ticker": "UL",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 58.57870916666667,
+      "dividend": 69.14428571428572,
+      "growth": 24.92857142857143,
+      "big_call": 51.65334080952381,
+      "aaqs": 68.03935458333333,
+      "hgi": 34.92857142857143,
+      "screener_score": 48.53431812220039
+    },
+    "screener_score": 48.53431812220039,
+    "rank": null
+  },
+  {
+    "ticker": "UNH",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 42.95675025,
+      "dividend": 67.71857142857142,
+      "growth": 64.0,
+      "big_call": 56.698271528571425,
+      "aaqs": 57.553375125,
+      "hgi": 64.0,
+      "screener_score": 39.34968361545531
+    },
+    "screener_score": 39.34968361545531,
+    "rank": null
+  },
+  {
+    "ticker": "ALV.DE",
+    "source_universes": [
+      "qte77-watchlist",
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 41.95666555555556,
+      "dividend": 70.97,
+      "growth": 34.57142857142858,
+      "big_call": 48.445094793650796,
+      "aaqs": 54.85333277777778,
+      "hgi": 44.57142857142858,
+      "screener_score": 64.0415179169913
+    },
+    "screener_score": 64.0415179169913,
+    "rank": null
+  },
+  {
+    "ticker": "DECK",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 91.75583416666666,
+      "dividend": 0.0,
+      "growth": 50.35714285714286,
+      "big_call": 51.80947652380952,
+      "aaqs": 68.65291708333334,
+      "hgi": 60.35714285714286,
+      "screener_score": 61.6562201984127
+    },
+    "screener_score": 61.6562201984127,
+    "rank": null
+  },
+  {
+    "ticker": "ENEL.MI",
+    "source_universes": [
+      "qte77-watchlist",
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 39.066834166666666,
+      "dividend": 35.357142857142854,
+      "growth": 56.42857142857143,
+      "big_call": 43.16244795238095,
+      "aaqs": 49.18341708333333,
+      "hgi": 66.42857142857143,
+      "screener_score": 49.42536040092639
+    },
+    "screener_score": 49.42536040092639,
+    "rank": null
+  },
+  {
+    "ticker": "FIX",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 87.57995916666667,
+      "dividend": 9.051428571428568,
+      "growth": 100.0,
+      "big_call": 67.74741223809524,
+      "aaqs": 52.289979583333334,
+      "hgi": 100.0,
+      "screener_score": 46.209958756608685
+    },
+    "screener_score": 46.209958756608685,
+    "rank": null
+  },
+  {
+    "ticker": "ICTEF",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 72.14333333333333,
+      "dividend": 64.08285714285715,
+      "growth": 54.714285714285715,
+      "big_call": 64.49647619047619,
+      "aaqs": 66.67166666666667,
+      "hgi": 64.71428571428572,
+      "screener_score": 34.41652777777778
+    },
+    "screener_score": 34.41652777777778,
+    "rank": null
+  },
+  {
+    "ticker": "IDCC",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 87.07733333333334,
+      "dividend": 39.394285714285715,
+      "growth": 56.214285714285715,
+      "big_call": 63.51350476190477,
+      "aaqs": 55.03866666666667,
+      "hgi": 66.21428571428572,
+      "screener_score": 40.41415420634921
+    },
+    "screener_score": 40.41415420634921,
+    "rank": null
+  },
+  {
+    "ticker": "LPX",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 34.05912525,
+      "dividend": 11.142857142857142,
+      "growth": 67.28571428571429,
+      "big_call": 37.15222152857143,
+      "aaqs": 25.979562625000003,
+      "hgi": 67.28571428571429,
+      "screener_score": 25.065042226190474
+    },
+    "screener_score": 25.065042226190474,
+    "rank": -10
+  },
+  {
+    "ticker": "MCO",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 75.0,
+      "dividend": 30.80428571428571,
+      "growth": 41.85714285714286,
+      "big_call": 51.79842857142857,
+      "aaqs": 55.2,
+      "hgi": 51.85714285714286,
+      "screener_score": 42.72290289284824
+    },
+    "screener_score": 42.72290289284824,
+    "rank": null
+  },
+  {
+    "ticker": "META",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 94.02487500000001,
+      "dividend": 9.374285714285714,
+      "growth": 82.92857142857144,
+      "big_call": 65.30080714285715,
+      "aaqs": 65.5624375,
+      "hgi": 92.92857142857144,
+      "screener_score": 54.13951909921631
+    },
+    "screener_score": 54.13951909921631,
+    "rank": null
+  },
+  {
+    "ticker": "MNST",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 95.30395916666667,
+      "dividend": 0.0,
+      "growth": 46.21428571428572,
+      "big_call": 51.98586938095239,
+      "aaqs": 84.02697958333334,
+      "hgi": 56.21428571428572,
+      "screener_score": 59.809596472311156
+    },
+    "screener_score": 59.809596472311156,
+    "rank": null
+  },
+  {
+    "ticker": "MPWR",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 94.89766583333333,
+      "dividend": 45.864285714285714,
+      "growth": 98.07142857142858,
+      "big_call": 81.13978061904763,
+      "aaqs": 55.44883291666667,
+      "hgi": 100.0,
+      "screener_score": 56.0430796962269
+    },
+    "screener_score": 56.0430796962269,
+    "rank": null
+  },
+  {
+    "ticker": "NTES",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 84.85104333333334,
+      "dividend": 59.46142857142857,
+      "growth": 25.714285714285722,
+      "big_call": 59.493131619047624,
+      "aaqs": 71.77552166666666,
+      "hgi": 35.71428571428572,
+      "screener_score": 60.957317896825394
+    },
+    "screener_score": 60.957317896825394,
+    "rank": null
+  },
+  {
+    "ticker": "QCOM",
+    "source_universes": [
+      "qte77-watchlist",
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 77.67533583333334,
+      "dividend": 45.35714285714285,
+      "growth": 16.571428571428573,
+      "big_call": 49.648705761904765,
+      "aaqs": 45.63766791666667,
+      "hgi": 26.571428571428573,
+      "screener_score": 46.93029618498602
+    },
+    "screener_score": 46.93029618498602,
+    "rank": null
+  },
+  {
+    "ticker": "REA.AX",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 5,
+    "composite_breakdown": {
+      "quality": 99.504875,
+      "dividend": 64.47571428571428,
+      "growth": null,
+      "big_call": 84.49237755102041,
+      "aaqs": 81.3774375,
+      "hgi": null,
+      "screener_score": 51.46127214285714
+    },
+    "screener_score": 51.46127214285714,
+    "rank": null
+  },
+  {
+    "ticker": "SEZL",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 95.37425,
+      "dividend": 0.0,
+      "growth": 94.71428571428572,
+      "big_call": 66.56398571428572,
+      "aaqs": 47.687125,
+      "hgi": 100.0,
+      "screener_score": 67.06038654622694
+    },
+    "screener_score": 67.06038654622694,
+    "rank": 20
+  },
+  {
+    "ticker": "STRL",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 89.18045833333333,
+      "dividend": 0.0,
+      "growth": 100.0,
+      "big_call": 65.67218333333334,
+      "aaqs": 44.59022916666667,
+      "hgi": 100.0,
+      "screener_score": 46.953136977029935
+    },
+    "screener_score": 46.953136977029935,
+    "rank": null
+  },
+  {
+    "ticker": "TSM",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 98.1015,
+      "dividend": 33.174285714285716,
+      "growth": 100.0,
+      "big_call": 79.19288571428572,
+      "aaqs": 68.15075,
+      "hgi": 100.0,
+      "screener_score": 63.35375823478122
+    },
+    "screener_score": 63.35375823478122,
+    "rank": null
+  },
+  {
+    "ticker": "YOU",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 86.23454166666667,
+      "dividend": 41.89142857142857,
+      "growth": 84.14285714285714,
+      "big_call": 72.30410238095237,
+      "aaqs": 72.19227083333334,
+      "hgi": 94.14285714285714,
+      "screener_score": 61.46844513145293
+    },
+    "screener_score": 61.46844513145293,
+    "rank": null
+  },
+  {
+    "ticker": "000660.KS",
+    "source_universes": [
+      "qte77-watchlist",
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13",
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 99.266875,
+      "dividend": 14.99714285714286,
+      "growth": 100.0,
+      "big_call": 74.20589285714286,
+      "aaqs": 49.6334375,
+      "hgi": 100.0,
+      "screener_score": 78.66248071950733
+    },
+    "screener_score": 78.66248071950733,
+    "rank": 1
+  },
+  {
+    "ticker": "002001.SZ",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 83.69062416666667,
+      "dividend": 70.02,
+      "growth": 40.92857142857143,
+      "big_call": 66.7608210952381,
+      "aaqs": 85.37031208333335,
+      "hgi": 50.92857142857143,
+      "screener_score": 70.66167361281914
+    },
+    "screener_score": 70.66167361281914,
+    "rank": 10
+  },
+  {
+    "ticker": "2371.T",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 95.46658333333335,
+      "dividend": 35.97,
+      "growth": 44.42857142857143,
+      "big_call": 62.306204761904766,
+      "aaqs": 83.15829166666668,
+      "hgi": 54.42857142857143,
+      "screener_score": 72.12864819242944
+    },
+    "screener_score": 72.12864819242944,
+    "rank": 7
+  },
+  {
+    "ticker": "2379.TW",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 65.79024983333333,
+      "dividend": 39.66571428571429,
+      "growth": 62.35714285714287,
+      "big_call": 56.92295707619048,
+      "aaqs": 63.72012491666667,
+      "hgi": 72.35714285714286,
+      "screener_score": 49.19743478373171
+    },
+    "screener_score": 49.19743478373171,
+    "rank": null
+  },
+  {
+    "ticker": "2454.TW",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 63.88429166666667,
+      "dividend": 24.989996999999995,
+      "growth": 49.07142857142857,
+      "big_call": 47.77214433809524,
+      "aaqs": 31.942145833333335,
+      "hgi": 59.07142857142857,
+      "screener_score": 54.867814181787814
+    },
+    "screener_score": 54.867814181787814,
+    "rank": null
+  },
+  {
+    "ticker": "2603.TW",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 58.952167,
+      "dividend": 89.06857142857143,
+      "growth": 100.0,
+      "big_call": 80.30143822857143,
+      "aaqs": 65.9010835,
+      "hgi": 100.0,
+      "screener_score": 70.48817848845768
+    },
+    "screener_score": 70.48817848845768,
+    "rank": 11
+  },
+  {
+    "ticker": "600066.SS",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 81.22012666666667,
+      "dividend": 63.057142857142864,
+      "growth": 18.28571428571429,
+      "big_call": 56.89090780952382,
+      "aaqs": 88.78506333333334,
+      "hgi": 28.28571428571429,
+      "screener_score": 59.13151554761651
+    },
+    "screener_score": 59.13151554761651,
+    "rank": null
+  },
+  {
+    "ticker": "6368.T",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 72.24258333333333,
+      "dividend": 54.67857142857142,
+      "growth": 29.285714285714292,
+      "big_call": 54.08631904761904,
+      "aaqs": 52.496291666666664,
+      "hgi": 39.28571428571429,
+      "screener_score": 57.58486111111111
+    },
+    "screener_score": 57.58486111111111,
+    "rank": null
+  },
+  {
+    "ticker": "6857.T",
+    "source_universes": [
+      "qte77-watchlist"
+    ],
+    "snapshot_dates": {
+      "qte77-watchlist": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 98.829375,
+      "dividend": 12.744285714285713,
+      "growth": 100.0,
+      "big_call": 73.35503571428572,
+      "aaqs": 66.3646875,
+      "hgi": 100.0,
+      "screener_score": 45.46409871131032
+    },
+    "screener_score": 45.46409871131032,
+    "rank": null
+  },
+  {
+    "ticker": "AAPL",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 89.46424999999999,
+      "dividend": 14.085714285714285,
+      "growth": 47.0,
+      "big_call": 54.11141428571428,
+      "aaqs": 67.95712499999999,
+      "hgi": 57.0,
+      "screener_score": 47.86996336667991
+    },
+    "screener_score": 47.86996336667991,
+    "rank": null
+  },
+  {
+    "ticker": "ABBV",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 85.78666666666666,
+      "dividend": 17.0,
+      "growth": 71.64285714285714,
+      "big_call": 60.90752380952381,
+      "aaqs": 87.91833333333332,
+      "hgi": 81.64285714285714,
+      "screener_score": 65.0827639612757
+    },
+    "screener_score": 65.0827639612757,
+    "rank": 24
+  },
+  {
+    "ticker": "ADI",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 70.2505,
+      "dividend": 51.30571428571429,
+      "growth": 94.42857142857143,
+      "big_call": 71.82048571428572,
+      "aaqs": 52.65025,
+      "hgi": 100.0,
+      "screener_score": 49.94456722336985
+    },
+    "screener_score": 49.94456722336985,
+    "rank": null
+  },
+  {
+    "ticker": "ADP",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 69.09283333333333,
+      "dividend": 57.14857142857143,
+      "growth": 42.71428571428572,
+      "big_call": 57.59599047619048,
+      "aaqs": 65.67141666666667,
+      "hgi": 52.71428571428572,
+      "screener_score": 50.40608797565527
+    },
+    "screener_score": 50.40608797565527,
+    "rank": null
+  },
+  {
+    "ticker": "AMAT",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 96.872375,
+      "dividend": 20.547141857142854,
+      "growth": 95.07142857142858,
+      "big_call": 73.43452112857145,
+      "aaqs": 55.6611875,
+      "hgi": 100.0,
+      "screener_score": 61.58686478828337
+    },
+    "screener_score": 61.58686478828337,
+    "rank": null
+  },
+  {
+    "ticker": "AMD",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 57.958874166666675,
+      "dividend": 0.0,
+      "growth": 96.21428571428572,
+      "big_call": 52.047835380952385,
+      "aaqs": 28.979437083333337,
+      "hgi": 100.0,
+      "screener_score": 49.088883263970295
+    },
+    "screener_score": 49.088883263970295,
+    "rank": null
+  },
+  {
+    "ticker": "AMGN",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 64.85333333333334,
+      "dividend": 58.379999999999995,
+      "growth": 48.50000000000001,
+      "big_call": 58.00533333333334,
+      "aaqs": 72.00166666666667,
+      "hgi": 58.50000000000001,
+      "screener_score": 70.70819235619247
+    },
+    "screener_score": 70.70819235619247,
+    "rank": 9
+  },
+  {
+    "ticker": "ANET",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 100.0,
+      "dividend": 0.0,
+      "growth": 100.0,
+      "big_call": 70.0,
+      "aaqs": 59.975,
+      "hgi": 100.0,
+      "screener_score": 56.70390502048827
+    },
+    "screener_score": 56.70390502048827,
+    "rank": null
+  },
+  {
+    "ticker": "AVGO",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 93.64125,
+      "dividend": 38.29714085714285,
+      "growth": 100.0,
+      "big_call": 78.94564225714285,
+      "aaqs": 59.245625000000004,
+      "hgi": 100.0,
+      "screener_score": 60.62927142857143
+    },
+    "screener_score": 60.62927142857143,
+    "rank": null
+  },
+  {
+    "ticker": "AXP",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 51.90504166666667,
+      "dividend": 24.32,
+      "growth": 58.71428571428572,
+      "big_call": 45.67230238095239,
+      "aaqs": 49.152520833333334,
+      "hgi": 68.71428571428572,
+      "screener_score": 43.3105276984127
+    },
+    "screener_score": 43.3105276984127,
+    "rank": null
+  },
+  {
+    "ticker": "BAC",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 47.35333333333333,
+      "dividend": 47.76285714285714,
+      "growth": 22.071428571428577,
+      "big_call": 39.891619047619045,
+      "aaqs": 44.001666666666665,
+      "hgi": 32.07142857142858,
+      "screener_score": 44.31191619047619
+    },
+    "screener_score": 44.31191619047619,
+    "rank": null
+  },
+  {
+    "ticker": "BKNG",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 100.0,
+      "dividend": 25.55428571428571,
+      "growth": 32.50000000000001,
+      "big_call": 57.41628571428571,
+      "aaqs": 71.55000000000001,
+      "hgi": 42.50000000000001,
+      "screener_score": 50.61363
+    },
+    "screener_score": 50.61363,
+    "rank": null
+  },
+  {
+    "ticker": "BMY",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 69.237125,
+      "dividend": 74.40571428571428,
+      "growth": 31.5,
+      "big_call": 59.466564285714284,
+      "aaqs": 79.9685625,
+      "hgi": 41.5,
+      "screener_score": 71.0302030632891
+    },
+    "screener_score": 71.0302030632891,
+    "rank": 8
+  },
+  {
+    "ticker": "BSX",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 57.132625,
+      "dividend": 0.0,
+      "growth": 15.285714285714288,
+      "big_call": 27.438764285714285,
+      "aaqs": 64.6663125,
+      "hgi": 25.28571428571429,
+      "screener_score": 42.479992619047614
+    },
+    "screener_score": 42.479992619047614,
+    "rank": null
+  },
+  {
+    "ticker": "BX",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 89.562665,
+      "dividend": 31.928571428571423,
+      "growth": 30.85714285714286,
+      "big_call": 54.66078028571428,
+      "aaqs": 57.156332500000005,
+      "hgi": 40.85714285714286,
+      "screener_score": 45.26668666666667
+    },
+    "screener_score": 45.26668666666667,
+    "rank": null
+  },
+  {
+    "ticker": "C",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 45.31,
+      "dividend": 41.85571328571428,
+      "growth": 70.0,
+      "big_call": 51.680713985714284,
+      "aaqs": 43.68,
+      "hgi": 80.0,
+      "screener_score": 45.68514268123867
+    },
+    "screener_score": 45.68514268123867,
+    "rank": null
+  },
+  {
+    "ticker": "CAT",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 55.79083333333334,
+      "dividend": 32.96571528571428,
+      "growth": 73.85714285714286,
+      "big_call": 54.36319077619048,
+      "aaqs": 36.54541666666667,
+      "hgi": 83.85714285714286,
+      "screener_score": 40.19169515873016
+    },
+    "screener_score": 40.19169515873016,
+    "rank": null
+  },
+  {
+    "ticker": "CB",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 56.454375166666665,
+      "dividend": 22.164284714285714,
+      "growth": 31.92857142857143,
+      "big_call": 38.80960690952381,
+      "aaqs": 71.35218758333333,
+      "hgi": 41.92857142857143,
+      "screener_score": 54.687126901864715
+    },
+    "screener_score": 54.687126901864715,
+    "rank": null
+  },
+  {
+    "ticker": "CI",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 39.44579216666666,
+      "dividend": 44.50428771428571,
+      "growth": 18.28571428571429,
+      "big_call": 34.61531746666667,
+      "aaqs": 62.79789608333333,
+      "hgi": 18.28571428571429,
+      "screener_score": 41.935957240917276
+    },
+    "screener_score": 41.935957240917276,
+    "rank": null
+  },
+  {
+    "ticker": "CME",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 64.16079183333333,
+      "dividend": 19.165711285714288,
+      "growth": 49.35714285714286,
+      "big_call": 46.22117297619048,
+      "aaqs": 77.88039591666667,
+      "hgi": 59.35714285714286,
+      "screener_score": 47.13192987777864
+    },
+    "screener_score": 47.13192987777864,
+    "rank": null
+  },
+  {
+    "ticker": "CMCSA",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 42.11000033333333,
+      "dividend": 77.48428571428572,
+      "growth": 29.785714285714285,
+      "big_call": 49.025000133333336,
+      "aaqs": 54.555000166666666,
+      "hgi": 39.785714285714285,
+      "screener_score": 45.69671671016232
+    },
+    "screener_score": 45.69671671016232,
+    "rank": null
+  },
+  {
+    "ticker": "COP",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 71.82958666666667,
+      "dividend": 56.12428571428572,
+      "growth": 85.21428571428572,
+      "big_call": 71.1334060952381,
+      "aaqs": 80.91479333333334,
+      "hgi": 95.21428571428572,
+      "screener_score": 65.67011577859911
+    },
+    "screener_score": 65.67011577859911,
+    "rank": 22
+  },
+  {
+    "ticker": "COST",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 62.760000000000005,
+      "dividend": 30.69,
+      "growth": 56.0,
+      "big_call": 51.111000000000004,
+      "aaqs": 60.80500000000001,
+      "hgi": 56.0,
+      "screener_score": 35.33328632342863
+    },
+    "screener_score": 35.33328632342863,
+    "rank": null
+  },
+  {
+    "ticker": "CRM",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 55.720750333333335,
+      "dividend": 23.112857142857145,
+      "growth": 47.28571428571429,
+      "big_call": 43.40787156190477,
+      "aaqs": 46.085375166666665,
+      "hgi": 57.28571428571429,
+      "screener_score": 40.335759634920635
+    },
+    "screener_score": 40.335759634920635,
+    "rank": null
+  },
+  {
+    "ticker": "CSCO",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 80.15104333333333,
+      "dividend": 54.62428571428571,
+      "growth": 81.71428571428572,
+      "big_call": 72.96198876190476,
+      "aaqs": 64.72552166666667,
+      "hgi": 91.71428571428572,
+      "screener_score": 57.111121722166665
+    },
+    "screener_score": 57.111121722166665,
+    "rank": null
+  },
+  {
+    "ticker": "DE",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 32.92333166666667,
+      "dividend": 43.73428771428571,
+      "growth": 26.571428571428577,
+      "big_call": 34.26104755238096,
+      "aaqs": 44.061665833333336,
+      "hgi": 36.57142857142858,
+      "screener_score": 50.9864415770788
+    },
+    "screener_score": 50.9864415770788,
+    "rank": null
+  },
+  {
+    "ticker": "DIS",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 50.11750083333333,
+      "dividend": 37.49714085714285,
+      "growth": 75.35714285714286,
+      "big_call": 53.90328544761905,
+      "aaqs": 41.233750416666666,
+      "hgi": 85.35714285714286,
+      "screener_score": 42.048701866867205
+    },
+    "screener_score": 42.048701866867205,
+    "rank": null
+  },
+  {
+    "ticker": "DUK",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 41.06287516666667,
+      "dividend": 61.66857642857143,
+      "growth": 40.42857142857144,
+      "big_call": 47.05429442380953,
+      "aaqs": 63.13143758333334,
+      "hgi": 50.42857142857144,
+      "screener_score": 50.00007365310359
+    },
+    "screener_score": 50.00007365310359,
+    "rank": null
+  },
+  {
+    "ticker": "ELV",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 35.97545791666666,
+      "dividend": 42.455714285714286,
+      "growth": 42.35714285714286,
+      "big_call": 39.83404030952381,
+      "aaqs": 51.91272895833333,
+      "hgi": 42.35714285714286,
+      "screener_score": 41.199139964997144
+    },
+    "screener_score": 41.199139964997144,
+    "rank": null
+  },
+  {
+    "ticker": "ETN",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 55.6558325,
+      "dividend": 53.145714285714284,
+      "growth": 53.571428571428584,
+      "big_call": 54.27747585714286,
+      "aaqs": 48.70291625,
+      "hgi": 63.571428571428584,
+      "screener_score": 36.33910492197027
+    },
+    "screener_score": 36.33910492197027,
+    "rank": null
+  },
+  {
+    "ticker": "FISV",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": false,
+    "excluded_reason": "no_screener_score",
+    "populated_composites": 0,
+    "composite_breakdown": {
+      "quality": null,
+      "dividend": null,
+      "growth": null,
+      "big_call": null,
+      "aaqs": null,
+      "hgi": null,
+      "screener_score": null
+    },
+    "screener_score": null,
+    "rank": null
+  },
+  {
+    "ticker": "GE",
+    "source_universes": [
+      "sp500",
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13",
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 60.343041166666666,
+      "dividend": 24.08714285714286,
+      "growth": 46.28571428571429,
+      "big_call": 45.24907360952381,
+      "aaqs": 46.04652058333333,
+      "hgi": 56.28571428571429,
+      "screener_score": 31.093133438427685
+    },
+    "screener_score": 31.093133438427685,
+    "rank": -22
+  },
+  {
+    "ticker": "GILD",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 47.44833333333334,
+      "dividend": 57.53142857142857,
+      "growth": 19.142857142857146,
+      "big_call": 41.98161904761905,
+      "aaqs": 64.62416666666667,
+      "hgi": 29.142857142857146,
+      "screener_score": 63.46277976704593
+    },
+    "screener_score": 63.46277976704593,
+    "rank": null
+  },
+  {
+    "ticker": "GOOG",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 93.46495833333333,
+      "dividend": 6.847142457142857,
+      "growth": 31.928571428571434,
+      "big_call": 49.01869749904762,
+      "aaqs": 66.80747916666667,
+      "hgi": 41.92857142857143,
+      "screener_score": 56.222518968253965
+    },
+    "screener_score": 56.222518968253965,
+    "rank": null
+  },
+  {
+    "ticker": "GS",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 41.61333333333334,
+      "dividend": 43.879999999999995,
+      "growth": 72.92857142857144,
+      "big_call": 51.68790476190477,
+      "aaqs": 38.68166666666667,
+      "hgi": 82.92857142857144,
+      "screener_score": 43.08556111111112
+    },
+    "screener_score": 43.08556111111112,
+    "rank": null
+  },
+  {
+    "ticker": "HD",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 54.5825,
+      "dividend": 54.70428571428572,
+      "growth": 34.07142857142858,
+      "big_call": 48.46571428571429,
+      "aaqs": 54.61625,
+      "hgi": 44.07142857142858,
+      "screener_score": 39.8745657298404
+    },
+    "screener_score": 39.8745657298404,
+    "rank": null
+  },
+  {
+    "ticker": "HON",
+    "source_universes": [
+      "sp500",
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13",
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 69.26320750000001,
+      "dividend": 47.65571228571429,
+      "growth": 15.214285714285717,
+      "big_call": 46.566282400000006,
+      "aaqs": 63.40660375,
+      "hgi": 25.214285714285715,
+      "screener_score": 44.50174885863305
+    },
+    "screener_score": 44.50174885863305,
+    "rank": null
+  },
+  {
+    "ticker": "IBM",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 51.01929166666667,
+      "dividend": 60.06142857142858,
+      "growth": 49.78571428571429,
+      "big_call": 53.36185952380953,
+      "aaqs": 56.084645833333326,
+      "hgi": 59.78571428571429,
+      "screener_score": 38.55745641612396
+    },
+    "screener_score": 38.55745641612396,
+    "rank": null
+  },
+  {
+    "ticker": "ICE",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 55.80270816666667,
+      "dividend": 36.075714285714284,
+      "growth": 51.64285714285714,
+      "big_call": 48.63665469523809,
+      "aaqs": 57.50135408333334,
+      "hgi": 61.64285714285714,
+      "screener_score": 41.98421242058455
+    },
+    "screener_score": 41.98421242058455,
+    "rank": null
+  },
+  {
+    "ticker": "INTU",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 85.60329000000002,
+      "dividend": 42.55428571428571,
+      "growth": 72.92857142857143,
+      "big_call": 68.88617314285715,
+      "aaqs": 68.351645,
+      "hgi": 82.92857142857143,
+      "screener_score": 52.050850000000004
+    },
+    "screener_score": 52.050850000000004,
+    "rank": null
+  },
+  {
+    "ticker": "ISRG",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 79.60222111111112,
+      "dividend": 0.0,
+      "growth": 29.78571428571429,
+      "big_call": 40.776602730158736,
+      "aaqs": 54.15111055555556,
+      "hgi": 39.78571428571429,
+      "screener_score": 41.49354384920635
+    },
+    "screener_score": 41.49354384920635,
+    "rank": null
+  },
+  {
+    "ticker": "JPM",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 56.385555555555555,
+      "dividend": 41.37142857142857,
+      "growth": 42.92857142857143,
+      "big_call": 47.84422222222222,
+      "aaqs": 52.54277777777777,
+      "hgi": 52.92857142857143,
+      "screener_score": 46.41530924603175
+    },
+    "screener_score": 46.41530924603175,
+    "rank": null
+  },
+  {
+    "ticker": "KO",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 77.558875,
+      "dividend": 54.12142857142857,
+      "growth": 39.78571428571429,
+      "big_call": 59.19569285714286,
+      "aaqs": 82.2294375,
+      "hgi": 49.78571428571429,
+      "screener_score": 69.7494130952381
+    },
+    "screener_score": 69.7494130952381,
+    "rank": 14
+  },
+  {
+    "ticker": "LLY",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 84.634375,
+      "dividend": 25.28142857142857,
+      "growth": 67.78571428571429,
+      "big_call": 61.77389285714286,
+      "aaqs": 82.2671875,
+      "hgi": 77.78571428571429,
+      "screener_score": 61.61148032473189
+    },
+    "screener_score": 61.61148032473189,
+    "rank": null
+  },
+  {
+    "ticker": "LMT",
+    "source_universes": [
+      "sp500",
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13",
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 48.32166716666667,
+      "dividend": 65.86714285714285,
+      "growth": 47.14285714285714,
+      "big_call": 53.231666866666664,
+      "aaqs": 71.68583358333333,
+      "hgi": 57.14285714285714,
+      "screener_score": 59.03766111351815
+    },
+    "screener_score": 59.03766111351815,
+    "rank": null
+  },
+  {
+    "ticker": "MA",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 75.0,
+      "dividend": 21.915713285714283,
+      "growth": 54.07142857142858,
+      "big_call": 52.79614255714286,
+      "aaqs": 68.7,
+      "hgi": 64.07142857142858,
+      "screener_score": 51.34649182180742
+    },
+    "screener_score": 51.34649182180742,
+    "rank": null
+  },
+  {
+    "ticker": "MCD",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 93.98333,
+      "dividend": 60.56857142857143,
+      "growth": 36.78571428571429,
+      "big_call": 66.79961771428572,
+      "aaqs": 87.01666499999999,
+      "hgi": 46.78571428571429,
+      "screener_score": 48.6799475
+    },
+    "screener_score": 48.6799475,
+    "rank": null
+  },
+  {
+    "ticker": "MDLZ",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 48.025375,
+      "dividend": 59.28,
+      "growth": 65.92857142857143,
+      "big_call": 56.77272142857143,
+      "aaqs": 65.46268749999999,
+      "hgi": 75.92857142857143,
+      "screener_score": 50.07504583988762
+    },
+    "screener_score": 50.07504583988762,
+    "rank": null
+  },
+  {
+    "ticker": "MDT",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 54.092000000000006,
+      "dividend": 67.49999999999999,
+      "growth": 67.5,
+      "big_call": 62.1368,
+      "aaqs": 62.896,
+      "hgi": 77.5,
+      "screener_score": 45.79788761904762
+    },
+    "screener_score": 45.79788761904762,
+    "rank": null
+  },
+  {
+    "ticker": "MMC",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": false,
+    "excluded_reason": "no_screener_score",
+    "populated_composites": 0,
+    "composite_breakdown": {
+      "quality": null,
+      "dividend": null,
+      "growth": null,
+      "big_call": null,
+      "aaqs": null,
+      "hgi": null,
+      "screener_score": null
+    },
+    "screener_score": null,
+    "rank": null
+  },
+  {
+    "ticker": "MS",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 42.28416666666667,
+      "dividend": 53.19571428571429,
+      "growth": 42.142857142857146,
+      "big_call": 45.5152380952381,
+      "aaqs": 40.36708333333333,
+      "hgi": 52.142857142857146,
+      "screener_score": 46.00439900793651
+    },
+    "screener_score": 46.00439900793651,
+    "rank": null
+  },
+  {
+    "ticker": "NFLX",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 92.517875,
+      "dividend": 0.0,
+      "growth": 70.92857142857144,
+      "big_call": 58.285721428571435,
+      "aaqs": 56.5089375,
+      "hgi": 80.92857142857144,
+      "screener_score": 44.84117428571428
+    },
+    "screener_score": 44.84117428571428,
+    "rank": null
+  },
+  {
+    "ticker": "NKE",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 52.84395833333333,
+      "dividend": 55.43571428571428,
+      "growth": 24.000000000000007,
+      "big_call": 44.96829761904762,
+      "aaqs": 50.64697916666667,
+      "hgi": 24.000000000000007,
+      "screener_score": 35.864584444444446
+    },
+    "screener_score": 35.864584444444446,
+    "rank": null
+  },
+  {
+    "ticker": "NOW",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 45.114665333333335,
+      "dividend": 0.0,
+      "growth": 28.92857142857143,
+      "big_call": 26.724437561904764,
+      "aaqs": 47.08233266666667,
+      "hgi": 38.92857142857143,
+      "screener_score": 32.85448320634921
+    },
+    "screener_score": 32.85448320634921,
+    "rank": null
+  },
+  {
+    "ticker": "ORCL",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 60.595,
+      "dividend": 46.06428771428571,
+      "growth": 85.42857142857143,
+      "big_call": 63.685857742857145,
+      "aaqs": 34.972500000000004,
+      "hgi": 95.42857142857143,
+      "screener_score": 44.719684761904766
+    },
+    "screener_score": 44.719684761904766,
+    "rank": null
+  },
+  {
+    "ticker": "PEP",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 53.400000000000006,
+      "dividend": 58.55142857142857,
+      "growth": 45.00000000000001,
+      "big_call": 52.425428571428576,
+      "aaqs": 69.075,
+      "hgi": 55.00000000000001,
+      "screener_score": 45.826614285714285
+    },
+    "screener_score": 45.826614285714285,
+    "rank": null
+  },
+  {
+    "ticker": "PFE",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 53.39091666666667,
+      "dividend": 44.14285714285713,
+      "growth": 21.35714285714286,
+      "big_call": 41.006366666666665,
+      "aaqs": 68.89545833333332,
+      "hgi": 31.35714285714286,
+      "screener_score": 57.20028330901533
+    },
+    "screener_score": 57.20028330901533,
+    "rank": null
+  },
+  {
+    "ticker": "PGR",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 73.13912416666668,
+      "dividend": 74.46999999999998,
+      "growth": 29.428571428571434,
+      "big_call": 60.42522109523809,
+      "aaqs": 81.41956208333335,
+      "hgi": 39.42857142857143,
+      "screener_score": 49.700860550383695
+    },
+    "screener_score": 49.700860550383695,
+    "rank": null
+  },
+  {
+    "ticker": "PLD",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 52.887791666666665,
+      "dividend": 31.478571428571428,
+      "growth": 39.57142857142858,
+      "big_call": 42.47011666666667,
+      "aaqs": 44.39389583333333,
+      "hgi": 49.57142857142858,
+      "screener_score": 20.735194171742336
+    },
+    "screener_score": 20.735194171742336,
+    "rank": -8
+  },
+  {
+    "ticker": "PM",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 100.0,
+      "dividend": 37.760000000000005,
+      "growth": 29.071428571428577,
+      "big_call": 60.04942857142858,
+      "aaqs": 90.2,
+      "hgi": 39.07142857142858,
+      "screener_score": 60.15735130787168
+    },
+    "screener_score": 60.15735130787168,
+    "rank": null
+  },
+  {
+    "ticker": "RTX",
+    "source_universes": [
+      "sp500",
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13",
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 47.38108366666667,
+      "dividend": 55.99285714285714,
+      "growth": 60.78571428571429,
+      "big_call": 53.986004895238096,
+      "aaqs": 66.54054183333334,
+      "hgi": 70.78571428571429,
+      "screener_score": 40.974734379662834
+    },
+    "screener_score": 40.974734379662834,
+    "rank": null
+  },
+  {
+    "ticker": "SBUX",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 46.87833333333333,
+      "dividend": 17.5,
+      "growth": 61.07142857142857,
+      "big_call": 42.322761904761904,
+      "aaqs": 48.91416666666667,
+      "hgi": 71.07142857142857,
+      "screener_score": 39.16662374467869
+    },
+    "screener_score": 39.16662374467869,
+    "rank": null
+  },
+  {
+    "ticker": "SCHW",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 52.34112583333334,
+      "dividend": 31.172858142857137,
+      "growth": 61.07142857142857,
+      "big_call": 48.60973634761905,
+      "aaqs": 58.09556291666667,
+      "hgi": 71.07142857142857,
+      "screener_score": 43.663309563492064
+    },
+    "screener_score": 43.663309563492064,
+    "rank": null
+  },
+  {
+    "ticker": "SO",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 42.270875833333335,
+      "dividend": 55.010000000000005,
+      "growth": 48.07142857142857,
+      "big_call": 47.83277890476191,
+      "aaqs": 64.06043791666667,
+      "hgi": 58.07142857142857,
+      "screener_score": 48.39119509453945
+    },
+    "screener_score": 48.39119509453945,
+    "rank": null
+  },
+  {
+    "ticker": "SPGI",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 72.0398325,
+      "dividend": 28.060000000000002,
+      "growth": 40.64285714285715,
+      "big_call": 49.42679014285714,
+      "aaqs": 60.41991625,
+      "hgi": 50.64285714285715,
+      "screener_score": 37.58142487463221
+    },
+    "screener_score": 37.58142487463221,
+    "rank": null
+  },
+  {
+    "ticker": "SYK",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 64.01920833333334,
+      "dividend": 46.20428571428572,
+      "growth": 25.64285714285715,
+      "big_call": 47.1618261904762,
+      "aaqs": 63.88460416666666,
+      "hgi": 35.64285714285715,
+      "screener_score": 46.484299920634925
+    },
+    "screener_score": 46.484299920634925,
+    "rank": null
+  },
+  {
+    "ticker": "T",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 42.387333,
+      "dividend": 75.85428271428572,
+      "growth": 18.071428571428573,
+      "big_call": 45.132646585714284,
+      "aaqs": 59.6686665,
+      "hgi": 28.071428571428573,
+      "screener_score": 44.28887237209653
+    },
+    "screener_score": 44.28887237209653,
+    "rank": null
+  },
+  {
+    "ticker": "TJX",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 66.01245833333334,
+      "dividend": 42.992854142857134,
+      "growth": 38.642857142857146,
+      "big_call": 50.89569671904762,
+      "aaqs": 68.30622916666667,
+      "hgi": 48.642857142857146,
+      "screener_score": 40.16714373015873
+    },
+    "screener_score": 40.16714373015873,
+    "rank": null
+  },
+  {
+    "ticker": "TSLA",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 31.272291666666664,
+      "dividend": 0.0,
+      "growth": 14.142857142857142,
+      "big_call": 16.751773809523808,
+      "aaqs": 22.81114583333333,
+      "hgi": 14.142857142857142,
+      "screener_score": 9.265555555555554
+    },
+    "screener_score": 9.265555555555554,
+    "rank": -5
+  },
+  {
+    "ticker": "TXN",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 90.91325,
+      "dividend": 42.044285714285714,
+      "growth": 84.07142857142858,
+      "big_call": 74.20001428571429,
+      "aaqs": 60.631625,
+      "hgi": 94.07142857142858,
+      "screener_score": 68.29283342261678
+    },
+    "screener_score": 68.29283342261678,
+    "rank": 16
+  },
+  {
+    "ticker": "UBER",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 48.89666633333333,
+      "dividend": 0.0,
+      "growth": 21.142857142857146,
+      "big_call": 25.90152367619048,
+      "aaqs": 42.14833316666666,
+      "hgi": 31.142857142857146,
+      "screener_score": 35.171382111111114
+    },
+    "screener_score": 35.171382111111114,
+    "rank": null
+  },
+  {
+    "ticker": "USB",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 50.27000111111111,
+      "dividend": 70.28857142857143,
+      "growth": 41.85714285714286,
+      "big_call": 53.75171473015873,
+      "aaqs": 49.685000555555554,
+      "hgi": 51.85714285714286,
+      "screener_score": 49.20188149339795
+    },
+    "screener_score": 49.20188149339795,
+    "rank": null
+  },
+  {
+    "ticker": "V",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 92.054,
+      "dividend": 26.964285714285715,
+      "growth": 53.64285714285715,
+      "big_call": 61.00374285714286,
+      "aaqs": 76.827,
+      "hgi": 63.64285714285715,
+      "screener_score": 57.79838184177847
+    },
+    "screener_score": 57.79838184177847,
+    "rank": null
+  },
+  {
+    "ticker": "VRTX",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 81.16508333333334,
+      "dividend": 0.0,
+      "growth": 22.71428571428572,
+      "big_call": 39.28031904761905,
+      "aaqs": 82.85754166666666,
+      "hgi": 32.71428571428572,
+      "screener_score": 57.615735580006046
+    },
+    "screener_score": 57.615735580006046,
+    "rank": null
+  },
+  {
+    "ticker": "WFC",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 50.07555555555555,
+      "dividend": 45.01857142857143,
+      "growth": 37.92857142857144,
+      "big_call": 44.91436507936508,
+      "aaqs": 52.11277777777778,
+      "hgi": 47.92857142857144,
+      "screener_score": 47.86865246031746
+    },
+    "screener_score": 47.86865246031746,
+    "rank": null
+  },
+  {
+    "ticker": "WMT",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 46.39329083333334,
+      "dividend": 43.02428571428572,
+      "growth": 18.35714285714286,
+      "big_call": 36.971744904761906,
+      "aaqs": 60.49664541666667,
+      "hgi": 18.35714285714286,
+      "screener_score": 25.905864791093986
+    },
+    "screener_score": 25.905864791093986,
+    "rank": -13
+  },
+  {
+    "ticker": "XOM",
+    "source_universes": [
+      "sp500"
+    ],
+    "snapshot_dates": {
+      "sp500": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 58.353166666666674,
+      "dividend": 62.46142857142857,
+      "growth": 87.57142857142858,
+      "big_call": 68.35112380952381,
+      "aaqs": 74.35158333333334,
+      "hgi": 97.57142857142858,
+      "screener_score": 56.996915058662516
+    },
+    "screener_score": 56.996915058662516,
+    "rank": null
+  },
+  {
+    "ticker": "ADYEN.AS",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 75.60149966666667,
+      "dividend": 0.0,
+      "growth": 51.285714285714285,
+      "big_call": 45.62631415238096,
+      "aaqs": 41.15074983333333,
+      "hgi": 61.285714285714285,
+      "screener_score": 37.72324322222222
+    },
+    "screener_score": 37.72324322222222,
+    "rank": null
+  },
+  {
+    "ticker": "AD.AS",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 32.6279175,
+      "dividend": 72.56,
+      "growth": 38.0,
+      "big_call": 46.219167,
+      "aaqs": 58.51395875,
+      "hgi": 38.0,
+      "screener_score": 44.2121520382136
+    },
+    "screener_score": 44.2121520382136,
+    "rank": null
+  },
+  {
+    "ticker": "AI.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 55.61912433333333,
+      "dividend": 52.470000000000006,
+      "growth": 29.64285714285715,
+      "big_call": 46.88150687619048,
+      "aaqs": 63.03456216666667,
+      "hgi": 39.64285714285715,
+      "screener_score": 52.64743346638892
+    },
+    "screener_score": 52.64743346638892,
+    "rank": null
+  },
+  {
+    "ticker": "AIR.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 50.66191666666666,
+      "dividend": 52.315714285714286,
+      "growth": 41.85714285714286,
+      "big_call": 48.51662380952381,
+      "aaqs": 54.00595833333333,
+      "hgi": 41.85714285714286,
+      "screener_score": 35.13307883651202
+    },
+    "screener_score": 35.13307883651202,
+    "rank": null
+  },
+  {
+    "ticker": "ASML.AS",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 98.88787500000001,
+      "dividend": 26.67857142857143,
+      "growth": 100.0,
+      "big_call": 77.55872142857143,
+      "aaqs": 65.2689375,
+      "hgi": 100.0,
+      "screener_score": 54.961947627910085
+    },
+    "screener_score": 54.961947627910085,
+    "rank": null
+  },
+  {
+    "ticker": "CS.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 33.61037583333333,
+      "dividend": 73.25571428571429,
+      "growth": 41.21428571428572,
+      "big_call": 47.785150333333334,
+      "aaqs": 53.03018791666666,
+      "hgi": 51.21428571428572,
+      "screener_score": 65.3324332394661
+    },
+    "screener_score": 65.3324332394661,
+    "rank": 23
+  },
+  {
+    "ticker": "SAN.MC",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 49.52777777777778,
+      "dividend": 42.99142857142857,
+      "growth": 31.785714285714292,
+      "big_call": 42.24425396825397,
+      "aaqs": 52.91388888888889,
+      "hgi": 41.78571428571429,
+      "screener_score": 54.21062694059505
+    },
+    "screener_score": 54.21062694059505,
+    "rank": null
+  },
+  {
+    "ticker": "BAS.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 28.941041416666664,
+      "dividend": 38.892857142857146,
+      "growth": 34.92857142857143,
+      "big_call": 33.72284513809524,
+      "aaqs": 45.47052070833333,
+      "hgi": 34.92857142857143,
+      "screener_score": 43.41073197228556
+    },
+    "screener_score": 43.41073197228556,
+    "rank": null
+  },
+  {
+    "ticker": "BAYN.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 29.20825,
+      "dividend": 1.4999999999999998,
+      "growth": 34.42857142857144,
+      "big_call": 22.46187142857143,
+      "aaqs": 44.954125,
+      "hgi": 44.42857142857144,
+      "screener_score": 54.78998321120138
+    },
+    "screener_score": 54.78998321120138,
+    "rank": null
+  },
+  {
+    "ticker": "BBVA.MC",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 58.42222244444445,
+      "dividend": 79.16142857142856,
+      "growth": 58.71428571428572,
+      "big_call": 64.73160326349206,
+      "aaqs": 59.06111122222222,
+      "hgi": 68.71428571428572,
+      "screener_score": 58.885327500802575
+    },
+    "screener_score": 58.885327500802575,
+    "rank": null
+  },
+  {
+    "ticker": "BMW.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 22.59854166666667,
+      "dividend": 93.52,
+      "growth": 20.285714285714292,
+      "big_call": 43.181130952380954,
+      "aaqs": 41.474270833333335,
+      "hgi": 20.285714285714292,
+      "screener_score": 35.65619250793651
+    },
+    "screener_score": 35.65619250793651,
+    "rank": null
+  },
+  {
+    "ticker": "BNP.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 46.546665999999995,
+      "dividend": 99.27000000000001,
+      "growth": 41.35714285714286,
+      "big_call": 60.80680925714286,
+      "aaqs": 47.198333,
+      "hgi": 51.35714285714286,
+      "screener_score": 58.40650866216433
+    },
+    "screener_score": 58.40650866216433,
+    "rank": null
+  },
+  {
+    "ticker": "DB1.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 58.831875000000004,
+      "dividend": 44.394285714285715,
+      "growth": 54.28571428571429,
+      "big_call": 53.136750000000006,
+      "aaqs": 72.5159375,
+      "hgi": 64.28571428571429,
+      "screener_score": 60.96400273231851
+    },
+    "screener_score": 60.96400273231851,
+    "rank": null
+  },
+  {
+    "ticker": "DHL.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 40.11604116666667,
+      "dividend": 66.46714285714286,
+      "growth": 44.35714285714286,
+      "big_call": 49.29370218095238,
+      "aaqs": 42.483020583333335,
+      "hgi": 44.35714285714286,
+      "screener_score": 47.64154185997283
+    },
+    "screener_score": 47.64154185997283,
+    "rank": null
+  },
+  {
+    "ticker": "DTE.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 46.00008416666667,
+      "dividend": 72.74,
+      "growth": 45.0,
+      "big_call": 53.72203366666667,
+      "aaqs": 64.75004208333334,
+      "hgi": 55.0,
+      "screener_score": 48.17470083207663
+    },
+    "screener_score": 48.17470083207663,
+    "rank": null
+  },
+  {
+    "ticker": "ENI.MI",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 40.28595833333333,
+      "dividend": 79.14714285714285,
+      "growth": 83.35714285714286,
+      "big_call": 64.86566904761904,
+      "aaqs": 63.99297916666667,
+      "hgi": 83.35714285714286,
+      "screener_score": 64.22767230560156
+    },
+    "screener_score": 64.22767230560156,
+    "rank": null
+  },
+  {
+    "ticker": "EL.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 42.64345833333333,
+      "dividend": 42.01571428571428,
+      "growth": 41.42857142857143,
+      "big_call": 42.090669047619045,
+      "aaqs": 57.24672916666667,
+      "hgi": 51.42857142857143,
+      "screener_score": 29.62707587301587
+    },
+    "screener_score": 29.62707587301587,
+    "rank": -19
+  },
+  {
+    "ticker": "G.MI",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 34.878750000000004,
+      "dividend": 71.24714285714285,
+      "growth": 44.64285714285714,
+      "big_call": 48.7185,
+      "aaqs": 51.014375,
+      "hgi": 54.64285714285714,
+      "screener_score": 64.07556271976743
+    },
+    "screener_score": 64.07556271976743,
+    "rank": null
+  },
+  {
+    "ticker": "IBE.MC",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 44.17091666666667,
+      "dividend": 34.01142857142857,
+      "growth": 30.35714285714286,
+      "big_call": 36.97893809523809,
+      "aaqs": 61.360458333333334,
+      "hgi": 40.35714285714286,
+      "screener_score": 58.89937820203829
+    },
+    "screener_score": 58.89937820203829,
+    "rank": null
+  },
+  {
+    "ticker": "IFX.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 46.63145716666667,
+      "dividend": 36.199999999999996,
+      "growth": 78.07142857142858,
+      "big_call": 52.93401143809524,
+      "aaqs": 24.165728583333337,
+      "hgi": 88.07142857142858,
+      "screener_score": 41.42062298003618
+    },
+    "screener_score": 41.42062298003618,
+    "rank": null
+  },
+  {
+    "ticker": "INGA.AS",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 54.82777777777778,
+      "dividend": 78.42571228571428,
+      "growth": 37.142857142857146,
+      "big_call": 56.60168193968254,
+      "aaqs": 54.68888888888889,
+      "hgi": 47.142857142857146,
+      "screener_score": 59.570731414634224
+    },
+    "screener_score": 59.570731414634224,
+    "rank": null
+  },
+  {
+    "ticker": "ISP.MI",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 51.953334222222225,
+      "dividend": 84.04,
+      "growth": 41.642857142857146,
+      "big_call": 58.486190831746036,
+      "aaqs": 55.176667111111115,
+      "hgi": 51.642857142857146,
+      "screener_score": 53.940903237886545
+    },
+    "screener_score": 53.940903237886545,
+    "rank": null
+  },
+  {
+    "ticker": "ITX.MC",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 86.04704166666667,
+      "dividend": 51.23857142857143,
+      "growth": 42.21428571428572,
+      "big_call": 62.45467380952382,
+      "aaqs": 70.24852083333333,
+      "hgi": 52.21428571428572,
+      "screener_score": 47.35605840865716
+    },
+    "screener_score": 47.35605840865716,
+    "rank": null
+  },
+  {
+    "ticker": "KER.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 23.969958333333334,
+      "dividend": 12.785714285714283,
+      "growth": 12.214285714285717,
+      "big_call": 17.087983333333334,
+      "aaqs": 35.434979166666665,
+      "hgi": 22.214285714285715,
+      "screener_score": 31.697465396825397
+    },
+    "screener_score": 31.697465396825397,
+    "rank": -25
+  },
+  {
+    "ticker": "MBG.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 26.315250166666665,
+      "dividend": 88.6,
+      "growth": 49.92857142857143,
+      "big_call": 52.08467149523809,
+      "aaqs": 44.63262508333333,
+      "hgi": 49.92857142857143,
+      "screener_score": 38.44522843650794
+    },
+    "screener_score": 38.44522843650794,
+    "rank": null
+  },
+  {
+    "ticker": "MC.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 63.12258333333334,
+      "dividend": 64.67857142857143,
+      "growth": 27.071428571428577,
+      "big_call": 52.774033333333335,
+      "aaqs": 59.71129166666667,
+      "hgi": 37.07142857142858,
+      "screener_score": 42.59456253968254
+    },
+    "screener_score": 42.59456253968254,
+    "rank": null
+  },
+  {
+    "ticker": "MUV2.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 54.463417500000006,
+      "dividend": 74.68285714285715,
+      "growth": 29.85714285714286,
+      "big_call": 53.147367,
+      "aaqs": 70.78170875,
+      "hgi": 39.85714285714286,
+      "screener_score": 47.6539473096904
+    },
+    "screener_score": 47.6539473096904,
+    "rank": null
+  },
+  {
+    "ticker": "OR.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 67.78050166666667,
+      "dividend": 50.02285714285715,
+      "growth": 36.57142857142857,
+      "big_call": 53.09048638095238,
+      "aaqs": 63.01525083333333,
+      "hgi": 46.57142857142857,
+      "screener_score": 45.40089354548235
+    },
+    "screener_score": 45.40089354548235,
+    "rank": null
+  },
+  {
+    "ticker": "PRX.AS",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 35.91545833333333,
+      "dividend": 11.044285514285715,
+      "growth": 50.0,
+      "big_call": 32.679468987619046,
+      "aaqs": 48.43272916666666,
+      "hgi": 50.0,
+      "screener_score": 45.8851323015873
+    },
+    "screener_score": 45.8851323015873,
+    "rank": null
+  },
+  {
+    "ticker": "RACE.MI",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 88.04896000000001,
+      "dividend": 44.715714285714284,
+      "growth": 43.85714285714286,
+      "big_call": 61.791441142857146,
+      "aaqs": 77.97448,
+      "hgi": 53.85714285714286,
+      "screener_score": 56.02062892330099
+    },
+    "screener_score": 56.02062892330099,
+    "rank": null
+  },
+  {
+    "ticker": "RI.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 49.91033333333334,
+      "dividend": 48.68428571428572,
+      "growth": 4.857142857142858,
+      "big_call": 36.026561904761905,
+      "aaqs": 62.43016666666667,
+      "hgi": 14.857142857142858,
+      "screener_score": 52.25810219842705
+    },
+    "screener_score": 52.25810219842705,
+    "rank": null
+  },
+  {
+    "ticker": "RMS.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 94.712,
+      "dividend": 52.28857142857143,
+      "growth": 29.500000000000004,
+      "big_call": 62.42137142857143,
+      "aaqs": 69.006,
+      "hgi": 39.5,
+      "screener_score": 51.88776380952382
+    },
+    "screener_score": 51.88776380952382,
+    "rank": null
+  },
+  {
+    "ticker": "SAF.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 63.259375,
+      "dividend": 43.337140857142856,
+      "growth": 25.71428571428572,
+      "big_call": 46.019177971428576,
+      "aaqs": 59.3046875,
+      "hgi": 35.71428571428572,
+      "screener_score": 37.57563518350606
+    },
+    "screener_score": 37.57563518350606,
+    "rank": null
+  },
+  {
+    "ticker": "SAN.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 54.03562491666666,
+      "dividend": 29.92857142857143,
+      "growth": 46.5,
+      "big_call": 44.54282139523809,
+      "aaqs": 72.64281245833334,
+      "hgi": 56.5,
+      "screener_score": 56.313504926749864
+    },
+    "screener_score": 56.313504926749864,
+    "rank": null
+  },
+  {
+    "ticker": "SAP.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 78.07720833333333,
+      "dividend": 45.96571528571428,
+      "growth": 47.571428571428584,
+      "big_call": 59.29202649047619,
+      "aaqs": 70.83860416666667,
+      "hgi": 57.571428571428584,
+      "screener_score": 40.65327087301588
+    },
+    "screener_score": 40.65327087301588,
+    "rank": null
+  },
+  {
+    "ticker": "SIE.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 45.890375000000006,
+      "dividend": 64.93142857142857,
+      "growth": 61.28571428571428,
+      "big_call": 56.221292857142856,
+      "aaqs": 39.47018750000001,
+      "hgi": 71.28571428571428,
+      "screener_score": 37.01162006215331
+    },
+    "screener_score": 37.01162006215331,
+    "rank": null
+  },
+  {
+    "ticker": "STLAM.MI",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 14.724375,
+      "dividend": 38.9,
+      "growth": 30.14285714285715,
+      "big_call": 26.602607142857146,
+      "aaqs": 31.5121875,
+      "hgi": 30.14285714285715,
+      "screener_score": 31.506666666666668
+    },
+    "screener_score": 31.506666666666668,
+    "rank": -23
+  },
+  {
+    "ticker": "SU.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 57.26366916666667,
+      "dividend": 62.80571428571428,
+      "growth": 56.50000000000001,
+      "big_call": 58.69718195238096,
+      "aaqs": 48.45683458333333,
+      "hgi": 66.5,
+      "screener_score": 36.359069839874216
+    },
+    "screener_score": 36.359069839874216,
+    "rank": null
+  },
+  {
+    "ticker": "TTE.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 60.23141666666667,
+      "dividend": 73.78571428571428,
+      "growth": 93.64285714285714,
+      "big_call": 74.3211380952381,
+      "aaqs": 78.39070833333334,
+      "hgi": 100.0,
+      "screener_score": 69.09270109621347
+    },
+    "screener_score": 69.09270109621347,
+    "rank": 15
+  },
+  {
+    "ticker": "DG.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 41.12808416666667,
+      "dividend": 74.86714285714285,
+      "growth": 37.92857142857143,
+      "big_call": 50.28994795238095,
+      "aaqs": 53.414042083333335,
+      "hgi": 47.92857142857143,
+      "screener_score": 41.553320167704264
+    },
+    "screener_score": 41.553320167704264,
+    "rank": null
+  },
+  {
+    "ticker": "VNA.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 41.2954585,
+      "dividend": 83.87286214285713,
+      "growth": 13.85714285714286,
+      "big_call": 45.8371849,
+      "aaqs": 34.67272925,
+      "hgi": 23.85714285714286,
+      "screener_score": 35.995401642857146
+    },
+    "screener_score": 35.995401642857146,
+    "rank": null
+  },
+  {
+    "ticker": "VOW3.DE",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 14.141375025,
+      "dividend": 50.0,
+      "growth": 19.571428571428573,
+      "big_call": 26.52797858142857,
+      "aaqs": 33.3206875125,
+      "hgi": 19.571428571428573,
+      "screener_score": 34.53208334166666
+    },
+    "screener_score": 34.53208334166666,
+    "rank": null
+  },
+  {
+    "ticker": "BN.PA",
+    "source_universes": [
+      "eurostoxx"
+    ],
+    "snapshot_dates": {
+      "eurostoxx": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 42.46679133333333,
+      "dividend": 49.14285714285714,
+      "growth": 38.42857142857143,
+      "big_call": 43.2581451047619,
+      "aaqs": 67.60839566666667,
+      "hgi": 48.42857142857143,
+      "screener_score": 38.543020682539684
+    },
+    "screener_score": 38.543020682539684,
+    "rank": null
+  },
+  {
+    "ticker": "BA",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 0.0,
+      "dividend": 0.0,
+      "growth": 34.142857142857146,
+      "big_call": 10.242857142857144,
+      "aaqs": 17.125,
+      "hgi": 34.142857142857146,
+      "screener_score": 5.1187499999999995
+    },
+    "screener_score": 5.1187499999999995,
+    "rank": -2
+  },
+  {
+    "ticker": "BAESY",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 47.65125,
+      "dividend": 61.330003,
+      "growth": 38.07142857142858,
+      "big_call": 48.88092947142857,
+      "aaqs": 73.825625,
+      "hgi": 38.07142857142858,
+      "screener_score": 46.47393476058262
+    },
+    "screener_score": 46.47393476058262,
+    "rank": null
+  },
+  {
+    "ticker": "BAH",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 47.09583266666667,
+      "dividend": 51.73428771428571,
+      "growth": 29.78571428571429,
+      "big_call": 43.29433366666667,
+      "aaqs": 66.42291633333333,
+      "hgi": 29.78571428571429,
+      "screener_score": 53.54668635123735
+    },
+    "screener_score": 53.54668635123735,
+    "rank": null
+  },
+  {
+    "ticker": "CACI",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 39.38266666666667,
+      "dividend": 0.0,
+      "growth": 37.07142857142858,
+      "big_call": 26.874495238095243,
+      "aaqs": 55.71633333333334,
+      "hgi": 47.07142857142858,
+      "screener_score": 47.2950772546967
+    },
+    "screener_score": 47.2950772546967,
+    "rank": null
+  },
+  {
+    "ticker": "DELL",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 55.18166666666667,
+      "dividend": 16.18,
+      "growth": 100.0,
+      "big_call": 56.92666666666667,
+      "aaqs": 39.86583333333334,
+      "hgi": 100.0,
+      "screener_score": 58.42406889525244
+    },
+    "screener_score": 58.42406889525244,
+    "rank": null
+  },
+  {
+    "ticker": "FLR",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 25.53666666666667,
+      "dividend": 0.0,
+      "growth": 43.57142857142857,
+      "big_call": 23.28609523809524,
+      "aaqs": 32.04333333333334,
+      "hgi": 43.57142857142857,
+      "screener_score": 34.995414283242965
+    },
+    "screener_score": 34.995414283242965,
+    "rank": null
+  },
+  {
+    "ticker": "ICFI",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 40.541250000000005,
+      "dividend": 15.569998999999996,
+      "growth": 56.142857142857146,
+      "big_call": 37.73035684285714,
+      "aaqs": 57.870625000000004,
+      "hgi": 56.142857142857146,
+      "screener_score": 40.23341809523809
+    },
+    "screener_score": 40.23341809523809,
+    "rank": null
+  },
+  {
+    "ticker": "J",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 34.90320825,
+      "dividend": 48.39714285714285,
+      "growth": 99.57142857142857,
+      "big_call": 58.351854728571425,
+      "aaqs": 50.376604125,
+      "hgi": 99.57142857142857,
+      "screener_score": 41.11707450117456
+    },
+    "screener_score": 41.11707450117456,
+    "rank": null
+  },
+  {
+    "ticker": "KBR",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 43.35095833333334,
+      "dividend": 31.975714285714282,
+      "growth": 44.5,
+      "big_call": 40.28309761904762,
+      "aaqs": 59.950479166666675,
+      "hgi": 44.5,
+      "screener_score": 44.21398587301587
+    },
+    "screener_score": 44.21398587301587,
+    "rank": null
+  },
+  {
+    "ticker": "LDOS",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 57.856625,
+      "dividend": 24.441428571428574,
+      "growth": 42.78571428571429,
+      "big_call": 43.310792857142864,
+      "aaqs": 64.6533125,
+      "hgi": 52.78571428571429,
+      "screener_score": 48.8506880952381
+    },
+    "screener_score": 48.8506880952381,
+    "rank": null
+  },
+  {
+    "ticker": "LHX",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 45.52141666666667,
+      "dividend": 59.51857142857142,
+      "growth": 57.42857142857143,
+      "big_call": 53.29270952380952,
+      "aaqs": 61.16070833333333,
+      "hgi": 67.42857142857143,
+      "screener_score": 34.481699603174604
+    },
+    "screener_score": 34.481699603174604,
+    "rank": null
+  },
+  {
+    "ticker": "MCK",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 18.37,
+      "dividend": 11.27,
+      "growth": 46.14285714285715,
+      "big_call": 24.571857142857144,
+      "aaqs": 52.76,
+      "hgi": 46.14285714285715,
+      "screener_score": 44.56870115220325
+    },
+    "screener_score": 44.56870115220325,
+    "rank": null
+  },
+  {
+    "ticker": "MMS",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 57.100417500000006,
+      "dividend": 32.668571428571425,
+      "growth": 55.142857142857146,
+      "big_call": 49.183595571428576,
+      "aaqs": 64.70020875,
+      "hgi": 65.14285714285714,
+      "screener_score": 55.12827273809524
+    },
+    "screener_score": 55.12827273809524,
+    "rank": null
+  },
+  {
+    "ticker": "NOC",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 58.002457500000006,
+      "dividend": 42.60857142857142,
+      "growth": 35.42857142857143,
+      "big_call": 46.61212585714286,
+      "aaqs": 79.00122875,
+      "hgi": 45.42857142857143,
+      "screener_score": 46.89940831932006
+    },
+    "screener_score": 46.89940831932006,
+    "rank": null
+  },
+  {
+    "ticker": "OSK",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 44.547541333333335,
+      "dividend": 40.355714285714285,
+      "growth": 18.357142857142858,
+      "big_call": 35.432873676190475,
+      "aaqs": 41.148770666666664,
+      "hgi": 18.357142857142858,
+      "screener_score": 40.47566617986617
+    },
+    "screener_score": 40.47566617986617,
+    "rank": null
+  },
+  {
+    "ticker": "PLTR",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 99.75175,
+      "dividend": 0.0,
+      "growth": 100.0,
+      "big_call": 69.9007,
+      "aaqs": 58.950874999999996,
+      "hgi": 100.0,
+      "screener_score": 42.84721768870012
+    },
+    "screener_score": 42.84721768870012,
+    "rank": null
+  },
+  {
+    "ticker": "PRSO",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 24.529875,
+      "dividend": 0.0,
+      "growth": 0.0,
+      "big_call": 9.811950000000001,
+      "aaqs": 40.9899375,
+      "hgi": 0.0,
+      "screener_score": 18.133333333333336
+    },
+    "screener_score": 18.133333333333336,
+    "rank": -7
+  },
+  {
+    "ticker": "SAIC",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 43.90358366666668,
+      "dividend": 22.812857142857144,
+      "growth": 55.571428571428584,
+      "big_call": 41.07671918095239,
+      "aaqs": 65.22679183333334,
+      "hgi": 55.571428571428584,
+      "screener_score": 63.232576746467025
+    },
+    "screener_score": 63.232576746467025,
+    "rank": null
+  },
+  {
+    "ticker": "SPCX",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": false,
+    "excluded_reason": "no_screener_score",
+    "populated_composites": 5,
+    "composite_breakdown": {
+      "quality": 47.4435,
+      "dividend": 0.0,
+      "growth": 100.0,
+      "big_call": 48.9774,
+      "aaqs": null,
+      "hgi": 100.0,
+      "screener_score": null
+    },
+    "screener_score": null,
+    "rank": null
+  },
+  {
+    "ticker": "TXT",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 43.387375500000005,
+      "dividend": 2.1542858142857138,
+      "growth": 45.14285714285715,
+      "big_call": 31.544093087142862,
+      "aaqs": 49.668687750000004,
+      "hgi": 45.14285714285715,
+      "screener_score": 40.04624230952381
+    },
+    "screener_score": 40.04624230952381,
+    "rank": null
+  },
+  {
+    "ticker": "WTF",
+    "source_universes": [
+      "federal-contractors"
+    ],
+    "snapshot_dates": {
+      "federal-contractors": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 6,
+    "composite_breakdown": {
+      "quality": 23.905,
+      "dividend": 0.0,
+      "growth": 0.0,
+      "big_call": 9.562000000000001,
+      "aaqs": null,
+      "hgi": 0.0,
+      "screener_score": 2.466666666666665
+    },
+    "screener_score": 2.466666666666665,
+    "rank": -1
+  },
+  {
+    "ticker": "7203.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 30.908250083333332,
+      "dividend": 50.184285714285714,
+      "growth": 27.5,
+      "big_call": 35.66858574761905,
+      "aaqs": 57.079125041666664,
+      "hgi": 27.5,
+      "screener_score": 46.220471782749755
+    },
+    "screener_score": 46.220471782749755,
+    "rank": null
+  },
+  {
+    "ticker": "6758.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 54.880250000000004,
+      "dividend": 20.352857142857143,
+      "growth": 55.42857142857144,
+      "big_call": 44.686528571428575,
+      "aaqs": 57.665125,
+      "hgi": 65.42857142857144,
+      "screener_score": 35.079591897305114
+    },
+    "screener_score": 35.079591897305114,
+    "rank": null
+  },
+  {
+    "ticker": "9984.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 11.406166666666667,
+      "dividend": 7.237143157142855,
+      "growth": 50.857142857142854,
+      "big_call": 21.99075247095238,
+      "aaqs": 28.478083333333338,
+      "hgi": 50.857142857142854,
+      "screener_score": 30.71131377095837
+    },
+    "screener_score": 30.71131377095837,
+    "rank": -20
+  },
+  {
+    "ticker": "9432.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 23.505250000000004,
+      "dividend": 68.53857142857143,
+      "growth": 19.071428571428573,
+      "big_call": 35.685100000000006,
+      "aaqs": 61.752625,
+      "hgi": 29.071428571428573,
+      "screener_score": 51.575551903449345
+    },
+    "screener_score": 51.575551903449345,
+    "rank": null
+  },
+  {
+    "ticker": "9433.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 46.12341633333333,
+      "dividend": 64.61999999999999,
+      "growth": 26.785714285714292,
+      "big_call": 45.87108081904761,
+      "aaqs": 73.06170816666666,
+      "hgi": 36.78571428571429,
+      "screener_score": 28.853404640062763
+    },
+    "screener_score": 28.853404640062763,
+    "rank": -17
+  },
+  {
+    "ticker": "6861.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 78.11,
+      "dividend": 33.035714285714285,
+      "growth": 89.07142857142858,
+      "big_call": 67.87614285714287,
+      "aaqs": 62.705,
+      "hgi": 99.07142857142858,
+      "screener_score": 74.24445747857409
+    },
+    "screener_score": 74.24445747857409,
+    "rank": 6
+  },
+  {
+    "ticker": "8035.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 98.07333333333334,
+      "dividend": 55.099996000000004,
+      "growth": 98.85714285714286,
+      "big_call": 85.41647499047619,
+      "aaqs": 62.68666666666667,
+      "hgi": 100.0,
+      "screener_score": 68.14783410247392
+    },
+    "screener_score": 68.14783410247392,
+    "rank": 17
+  },
+  {
+    "ticker": "9983.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 73.850041,
+      "dividend": 56.71142657142857,
+      "growth": 56.14285714285715,
+      "big_call": 63.39630151428572,
+      "aaqs": 76.3250205,
+      "hgi": 66.14285714285715,
+      "screener_score": 55.20747159919124
+    },
+    "screener_score": 55.20747159919124,
+    "rank": null
+  },
+  {
+    "ticker": "4063.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 67.5050825,
+      "dividend": 56.04285714285714,
+      "growth": 55.214285714285715,
+      "big_call": 60.379175857142855,
+      "aaqs": 57.427541250000004,
+      "hgi": 65.21428571428572,
+      "screener_score": 57.505371062154396
+    },
+    "screener_score": 57.505371062154396,
+    "rank": null
+  },
+  {
+    "ticker": "8306.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 45.135555555555555,
+      "dividend": 64.86571428571429,
+      "growth": 51.71428571428572,
+      "big_call": 53.028222222222226,
+      "aaqs": 62.992777777777775,
+      "hgi": 61.71428571428572,
+      "screener_score": 57.39848830799858
+    },
+    "screener_score": 57.39848830799858,
+    "rank": null
+  },
+  {
+    "ticker": "8316.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 43.235554888888885,
+      "dividend": 65.68856942857143,
+      "growth": 22.92857142857143,
+      "big_call": 43.879364212698405,
+      "aaqs": 60.61777744444444,
+      "hgi": 32.92857142857143,
+      "screener_score": 62.267317111660695
+    },
+    "screener_score": 62.267317111660695,
+    "rank": null
+  },
+  {
+    "ticker": "8411.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 48.93000111111112,
+      "dividend": 48.39857142857143,
+      "growth": 56.78571428571429,
+      "big_call": 51.127286158730165,
+      "aaqs": 65.01500055555556,
+      "hgi": 66.78571428571429,
+      "screener_score": 57.047293444139456
+    },
+    "screener_score": 57.047293444139456,
+    "rank": null
+  },
+  {
+    "ticker": "6501.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 53.03770883333333,
+      "dividend": 43.42857142857143,
+      "growth": 26.500000000000004,
+      "big_call": 42.19365496190476,
+      "aaqs": 62.34385441666667,
+      "hgi": 36.5,
+      "screener_score": 32.98195306819514
+    },
+    "screener_score": 32.98195306819514,
+    "rank": null
+  },
+  {
+    "ticker": "7267.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 10.332375000000003,
+      "dividend": 72.48571428571428,
+      "growth": 23.5,
+      "big_call": 32.928664285714284,
+      "aaqs": 47.8911875,
+      "hgi": 23.5,
+      "screener_score": 45.031105558656854
+    },
+    "screener_score": 45.031105558656854,
+    "rank": null
+  },
+  {
+    "ticker": "6367.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 43.41724966666666,
+      "dividend": 47.29713985714285,
+      "growth": 57.071428571428584,
+      "big_call": 48.677470395238096,
+      "aaqs": 60.20862483333333,
+      "hgi": 57.071428571428584,
+      "screener_score": 43.5025395574703
+    },
+    "screener_score": 43.5025395574703,
+    "rank": null
+  },
+  {
+    "ticker": "6981.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 63.77195833333333,
+      "dividend": 54.01571428571429,
+      "growth": 63.71428571428572,
+      "big_call": 60.827783333333336,
+      "aaqs": 49.43597916666666,
+      "hgi": 73.71428571428572,
+      "screener_score": 55.14202747382801
+    },
+    "screener_score": 55.14202747382801,
+    "rank": null
+  },
+  {
+    "ticker": "6594.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 12.9464585,
+      "dividend": 39.96,
+      "growth": 40.71428571428572,
+      "big_call": 29.380869114285716,
+      "aaqs": 27.673229250000002,
+      "hgi": 40.71428571428572,
+      "screener_score": 31.651617595238097
+    },
+    "screener_score": 31.651617595238097,
+    "rank": -24
+  },
+  {
+    "ticker": "6098.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 91.799625,
+      "dividend": 6.582857142857144,
+      "growth": 78.35714285714286,
+      "big_call": 62.20185,
+      "aaqs": 71.77481250000001,
+      "hgi": 88.35714285714286,
+      "screener_score": 57.804632673806296
+    },
+    "screener_score": 57.804632673806296,
+    "rank": null
+  },
+  {
+    "ticker": "7974.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 54.90666666666666,
+      "dividend": 54.92285314285715,
+      "growth": 3.5714285714285725,
+      "big_call": 39.51095118095238,
+      "aaqs": 72.65333333333334,
+      "hgi": 13.571428571428573,
+      "screener_score": 47.70628166666667
+    },
+    "screener_score": 47.70628166666667,
+    "rank": null
+  },
+  {
+    "ticker": "8058.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 32.05633316666667,
+      "dividend": 58.32,
+      "growth": 77.35714285714286,
+      "big_call": 53.525676123809525,
+      "aaqs": 54.02816658333333,
+      "hgi": 77.35714285714286,
+      "screener_score": 44.311092049873686
+    },
+    "screener_score": 44.311092049873686,
+    "rank": null
+  },
+  {
+    "ticker": "8001.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 37.05475,
+      "dividend": 45.5,
+      "growth": 59.64285714285715,
+      "big_call": 46.364757142857144,
+      "aaqs": 54.902375,
+      "hgi": 59.64285714285715,
+      "screener_score": 53.312766874430935
+    },
+    "screener_score": 53.312766874430935,
+    "rank": null
+  },
+  {
+    "ticker": "8053.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 31.325249833333334,
+      "dividend": 50.86857142857143,
+      "growth": 54.5,
+      "big_call": 44.14067136190476,
+      "aaqs": 50.13762491666667,
+      "hgi": 54.5,
+      "screener_score": 52.230000682611106
+    },
+    "screener_score": 52.230000682611106,
+    "rank": null
+  },
+  {
+    "ticker": "4661.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 64.29445833333334,
+      "dividend": 24.08,
+      "growth": 35.0,
+      "big_call": 43.44178333333333,
+      "aaqs": 74.64722916666668,
+      "hgi": 45.0,
+      "screener_score": 50.19330687978764
+    },
+    "screener_score": 50.19330687978764,
+    "rank": null
+  },
+  {
+    "ticker": "4502.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 35.683749999999996,
+      "dividend": 20.5,
+      "growth": 38.142857142857146,
+      "big_call": 31.86635714285714,
+      "aaqs": 66.516875,
+      "hgi": 48.142857142857146,
+      "screener_score": 63.46835976190476
+    },
+    "screener_score": 63.46835976190476,
+    "rank": null
+  },
+  {
+    "ticker": "6902.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 41.638042,
+      "dividend": 72.56571428571428,
+      "growth": 38.21428571428572,
+      "big_call": 49.8892168,
+      "aaqs": 56.019020999999995,
+      "hgi": 38.21428571428572,
+      "screener_score": 44.910813579941916
+    },
+    "screener_score": 44.910813579941916,
+    "rank": null
+  },
+  {
+    "ticker": "7741.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 97.59566666666666,
+      "dividend": 48.901431571428574,
+      "growth": 58.57142857142857,
+      "big_call": 71.2801247095238,
+      "aaqs": 82.54783333333333,
+      "hgi": 68.57142857142857,
+      "screener_score": 52.37919485754119
+    },
+    "screener_score": 52.37919485754119,
+    "rank": null
+  },
+  {
+    "ticker": "4452.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 53.92883333333334,
+      "dividend": 63.15856842857143,
+      "growth": 43.28571428571429,
+      "big_call": 53.50481814761905,
+      "aaqs": 73.78941666666667,
+      "hgi": 53.28571428571429,
+      "screener_score": 64.98906558201281
+    },
+    "screener_score": 64.98906558201281,
+    "rank": 25
+  },
+  {
+    "ticker": "4519.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 94.80110888888889,
+      "dividend": 58.151431571428574,
+      "growth": 64.71428571428572,
+      "big_call": 74.78015874126984,
+      "aaqs": 85.62555444444445,
+      "hgi": 74.71428571428572,
+      "screener_score": 59.924172222222225
+    },
+    "screener_score": 59.924172222222225,
+    "rank": null
+  },
+  {
+    "ticker": "4543.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 48.609209166666666,
+      "dividend": 53.278571428571425,
+      "growth": 48.142857142857146,
+      "big_call": 49.87011223809524,
+      "aaqs": 67.92960458333333,
+      "hgi": 58.142857142857146,
+      "screener_score": 48.52373379573195
+    },
+    "screener_score": 48.52373379573195,
+    "rank": null
+  },
+  {
+    "ticker": "4901.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 41.21354166666667,
+      "dividend": 47.32,
+      "growth": 36.07142857142858,
+      "big_call": 41.50284523809524,
+      "aaqs": 61.00677083333334,
+      "hgi": 36.07142857142858,
+      "screener_score": 44.27396126017872
+    },
+    "screener_score": 44.27396126017872,
+    "rank": null
+  },
+  {
+    "ticker": "6273.T",
+    "source_universes": [
+      "japan"
+    ],
+    "snapshot_dates": {
+      "japan": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 56.15444511111112,
+      "dividend": 40.955714285714286,
+      "growth": 86.07142857142858,
+      "big_call": 60.56992090158731,
+      "aaqs": 55.30222255555556,
+      "hgi": 96.07142857142858,
+      "screener_score": 53.63209078404498
+    },
+    "screener_score": 53.63209078404498,
+    "rank": null
+  },
+  {
+    "ticker": "VALE3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 50.27254166666667,
+      "dividend": 50.0,
+      "growth": 11.5,
+      "big_call": 38.55901666666667,
+      "aaqs": 56.66127083333333,
+      "hgi": 21.5,
+      "screener_score": 43.40773126984127
+    },
+    "screener_score": 43.40773126984127,
+    "rank": null
+  },
+  {
+    "ticker": "PETR4.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 84.48491666666666,
+      "dividend": 83.39,
+      "growth": 67.07142857142858,
+      "big_call": 78.93239523809524,
+      "aaqs": 92.24245833333333,
+      "hgi": 77.07142857142858,
+      "screener_score": 76.03916106804455
+    },
+    "screener_score": 76.03916106804455,
+    "rank": 4
+  },
+  {
+    "ticker": "PETR3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 84.48491666666666,
+      "dividend": 83.39,
+      "growth": 67.07142857142858,
+      "big_call": 78.93239523809524,
+      "aaqs": 92.24245833333333,
+      "hgi": 77.07142857142858,
+      "screener_score": 78.0176994368797
+    },
+    "screener_score": 78.0176994368797,
+    "rank": 3
+  },
+  {
+    "ticker": "ITUB4.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 60.050000000000004,
+      "dividend": 31.749999999999996,
+      "growth": 41.35714285714286,
+      "big_call": 45.95214285714286,
+      "aaqs": 76.35000000000001,
+      "hgi": 51.35714285714286,
+      "screener_score": 64.42313925245637
+    },
+    "screener_score": 64.42313925245637,
+    "rank": null
+  },
+  {
+    "ticker": "BBDC4.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 51.60333333333333,
+      "dividend": 58.55571428571429,
+      "growth": 61.28571428571429,
+      "big_call": 56.593761904761905,
+      "aaqs": 68.80166666666666,
+      "hgi": 71.28571428571429,
+      "screener_score": 59.23358369047619
+    },
+    "screener_score": 59.23358369047619,
+    "rank": null
+  },
+  {
+    "ticker": "ABEV3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 78.16054166666667,
+      "dividend": 61.23285214285714,
+      "growth": 24.428571428571434,
+      "big_call": 56.962643738095245,
+      "aaqs": 84.00527083333333,
+      "hgi": 34.42857142857143,
+      "screener_score": 59.36912400484191
+    },
+    "screener_score": 59.36912400484191,
+    "rank": null
+  },
+  {
+    "ticker": "BBAS3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": false,
+    "excluded_reason": "no_screener_score",
+    "populated_composites": 6,
+    "composite_breakdown": {
+      "quality": 59.43333333333333,
+      "dividend": 17.31857142857143,
+      "growth": 0.285714285714286,
+      "big_call": 29.05461904761905,
+      "aaqs": 70.36666666666666,
+      "hgi": 10.285714285714286,
+      "screener_score": null
+    },
+    "screener_score": null,
+    "rank": null
+  },
+  {
+    "ticker": "B3SA3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 79.39204166666667,
+      "dividend": 66.55857142857143,
+      "growth": 61.571428571428584,
+      "big_call": 70.19581666666667,
+      "aaqs": 86.19602083333334,
+      "hgi": 71.57142857142858,
+      "screener_score": 64.26989411672079
+    },
+    "screener_score": 64.26989411672079,
+    "rank": null
+  },
+  {
+    "ticker": "JBS",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 6,
+    "composite_breakdown": {
+      "quality": 15.685,
+      "dividend": 50.0,
+      "growth": 14.714285714285715,
+      "big_call": 25.688285714285715,
+      "aaqs": null,
+      "hgi": 14.714285714285715,
+      "screener_score": 34.837773780290384
+    },
+    "screener_score": 34.837773780290384,
+    "rank": null
+  },
+  {
+    "ticker": "WEGE3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 82.18275083333333,
+      "dividend": 23.357142857142854,
+      "growth": 33.28571428571429,
+      "big_call": 49.865957476190474,
+      "aaqs": 91.09137541666666,
+      "hgi": 43.28571428571429,
+      "screener_score": 48.31393359655191
+    },
+    "screener_score": 48.31393359655191,
+    "rank": null
+  },
+  {
+    "ticker": "SUZB3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 31.417916333333338,
+      "dividend": 32.465714285714284,
+      "growth": 60.0,
+      "big_call": 40.30688081904762,
+      "aaqs": 65.70895816666666,
+      "hgi": 70.0,
+      "screener_score": 58.964235754463395
+    },
+    "screener_score": 58.964235754463395,
+    "rank": null
+  },
+  {
+    "ticker": "CSNA3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 5.847499833333334,
+      "dividend": 0.0,
+      "growth": 12.714285714285717,
+      "big_call": 6.1532856476190485,
+      "aaqs": 15.698749916666664,
+      "hgi": 12.714285714285717,
+      "screener_score": 6.857222148148147
+    },
+    "screener_score": 6.857222148148147,
+    "rank": -3
+  },
+  {
+    "ticker": "EMBJ3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 40.33316666666667,
+      "dividend": 44.83571428571428,
+      "growth": 22.142857142857146,
+      "big_call": 36.226838095238094,
+      "aaqs": 54.89158333333334,
+      "hgi": 22.142857142857146,
+      "screener_score": 53.93284901329371
+    },
+    "screener_score": 53.93284901329371,
+    "rank": null
+  },
+  {
+    "ticker": "AXIA3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 62.11325,
+      "dividend": 47.54,
+      "growth": 29.000000000000004,
+      "big_call": 47.8073,
+      "aaqs": 74.381625,
+      "hgi": 39.0,
+      "screener_score": 56.10640776190476
+    },
+    "screener_score": 56.10640776190476,
+    "rank": null
+  },
+  {
+    "ticker": "CMIG4.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 55.2630825,
+      "dividend": 70.94,
+      "growth": 67.92857142857143,
+      "big_call": 63.76580442857143,
+      "aaqs": 75.48154125,
+      "hgi": 77.92857142857143,
+      "screener_score": 54.219365375874816
+    },
+    "screener_score": 54.219365375874816,
+    "rank": null
+  },
+  {
+    "ticker": "BPAC11.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 65.7988888888889,
+      "dividend": 24.14285714285714,
+      "growth": 33.214285714285715,
+      "big_call": 43.526698412698416,
+      "aaqs": 75.12444444444445,
+      "hgi": 43.214285714285715,
+      "screener_score": 63.34848814993557
+    },
+    "screener_score": 63.34848814993557,
+    "rank": null
+  },
+  {
+    "ticker": "RENT3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 45.6097075,
+      "dividend": 95.78,
+      "growth": 74.57142857142857,
+      "big_call": 69.34931157142857,
+      "aaqs": 63.87985375,
+      "hgi": 84.57142857142857,
+      "screener_score": 49.82403226190476
+    },
+    "screener_score": 49.82403226190476,
+    "rank": null
+  },
+  {
+    "ticker": "LREN3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 52.815958333333334,
+      "dividend": 87.98,
+      "growth": 21.92857142857143,
+      "big_call": 54.098954761904764,
+      "aaqs": 66.98297916666667,
+      "hgi": 31.92857142857143,
+      "screener_score": 49.53223563492064
+    },
+    "screener_score": 49.53223563492064,
+    "rank": null
+  },
+  {
+    "ticker": "KLBN11.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 14.155833333333334,
+      "dividend": 100.0,
+      "growth": 16.142857142857146,
+      "big_call": 40.50519047619048,
+      "aaqs": 56.00291666666667,
+      "hgi": 16.142857142857146,
+      "screener_score": 43.49017396825397
+    },
+    "screener_score": 43.49017396825397,
+    "rank": null
+  },
+  {
+    "ticker": "MGLU3.SA",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 20.60895825,
+      "dividend": 25.09285814285714,
+      "growth": 27.285714285714285,
+      "big_call": 23.957155028571428,
+      "aaqs": 47.604479125,
+      "hgi": 27.285714285714285,
+      "screener_score": 39.113818807803284
+    },
+    "screener_score": 39.113818807803284,
+    "rank": null
+  },
+  {
+    "ticker": "AMXB.MX",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 51.0267075,
+      "dividend": 50.80714285714285,
+      "growth": 39.64285714285715,
+      "big_call": 47.545683000000004,
+      "aaqs": 72.61335374999999,
+      "hgi": 49.64285714285715,
+      "screener_score": 62.55528919138952
+    },
+    "screener_score": 62.55528919138952,
+    "rank": null
+  },
+  {
+    "ticker": "WALMEX.MX",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 60.37774916666667,
+      "dividend": 48.707142857142856,
+      "growth": 26.500000000000004,
+      "big_call": 46.71324252380953,
+      "aaqs": 80.18887458333333,
+      "hgi": 26.500000000000004,
+      "screener_score": 42.696061865079365
+    },
+    "screener_score": 42.696061865079365,
+    "rank": null
+  },
+  {
+    "ticker": "GMEXICOB.MX",
+    "source_universes": [
+      "south-america"
+    ],
+    "snapshot_dates": {
+      "south-america": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 92.96658333333333,
+      "dividend": 43.97,
+      "growth": 91.35714285714286,
+      "big_call": 77.7847761904762,
+      "aaqs": 70.43329166666666,
+      "hgi": 100.0,
+      "screener_score": 70.4086852821238
+    },
+    "screener_score": 70.4086852821238,
+    "rank": 13
+  },
+  {
+    "ticker": "005930.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 99.650125,
+      "dividend": 68.540001,
+      "growth": 100.0,
+      "big_call": 90.4220503,
+      "aaqs": 59.400062500000004,
+      "hgi": 100.0,
+      "screener_score": 78.35089705490354
+    },
+    "screener_score": 78.35089705490354,
+    "rank": 2
+  },
+  {
+    "ticker": "373220.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 14.495083366666666,
+      "dividend": 0.0,
+      "growth": 100.0,
+      "big_call": 35.79803334666667,
+      "aaqs": 32.447541683333334,
+      "hgi": 100.0,
+      "screener_score": 7.692777788888888
+    },
+    "screener_score": 7.692777788888888,
+    "rank": -4
+  },
+  {
+    "ticker": "207940.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 78.12870833333334,
+      "dividend": 0.0,
+      "growth": 27.500000000000004,
+      "big_call": 39.50148333333334,
+      "aaqs": 84.73935416666666,
+      "hgi": 37.5,
+      "screener_score": 42.27033015873016
+    },
+    "screener_score": 42.27033015873016,
+    "rank": null
+  },
+  {
+    "ticker": "005380.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 20.869208333333333,
+      "dividend": 60.97571428571428,
+      "growth": 11.85714285714286,
+      "big_call": 30.197540476190476,
+      "aaqs": 16.434604166666666,
+      "hgi": 11.85714285714286,
+      "screener_score": 34.97290176223556
+    },
+    "screener_score": 34.97290176223556,
+    "rank": null
+  },
+  {
+    "ticker": "005490.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 26.642375083333334,
+      "dividend": 63.86285714285715,
+      "growth": 22.071428571428573,
+      "big_call": 36.43723574761905,
+      "aaqs": 21.946187541666667,
+      "hgi": 22.071428571428573,
+      "screener_score": 33.90736468241289
+    },
+    "screener_score": 33.90736468241289,
+    "rank": null
+  },
+  {
+    "ticker": "105560.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 46.60555562222223,
+      "dividend": 53.22571428571428,
+      "growth": 36.42857142857143,
+      "big_call": 45.5385079631746,
+      "aaqs": 56.50277781111111,
+      "hgi": 46.42857142857143,
+      "screener_score": 59.318505951402905
+    },
+    "screener_score": 59.318505951402905,
+    "rank": null
+  },
+  {
+    "ticker": "035420.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 46.014750750000005,
+      "dividend": 35.215714285714284,
+      "growth": 21.92857142857143,
+      "big_call": 35.549186014285716,
+      "aaqs": 43.332375375,
+      "hgi": 31.92857142857143,
+      "screener_score": 35.61095025
+    },
+    "screener_score": 35.61095025,
+    "rank": null
+  },
+  {
+    "ticker": "035720.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 37.54829166666667,
+      "dividend": 7.925714285714286,
+      "growth": 53.35714285714286,
+      "big_call": 33.40417380952381,
+      "aaqs": 41.57414583333333,
+      "hgi": 63.35714285714286,
+      "screener_score": 30.830355079365077
+    },
+    "screener_score": 30.830355079365077,
+    "rank": -21
+  },
+  {
+    "ticker": "051910.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 14.801875,
+      "dividend": 5.7857142857142865,
+      "growth": 77.14285714285715,
+      "big_call": 30.79932142857143,
+      "aaqs": 21.525937499999998,
+      "hgi": 77.14285714285715,
+      "screener_score": 25.333132142857142
+    },
+    "screener_score": 25.333132142857142,
+    "rank": -12
+  },
+  {
+    "ticker": "068270.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 62.112542000000005,
+      "dividend": 14.617143257142857,
+      "growth": 50.0,
+      "big_call": 44.23015977714286,
+      "aaqs": 75.706271,
+      "hgi": 60.0,
+      "screener_score": 45.0894702277302
+    },
+    "screener_score": 45.0894702277302,
+    "rank": null
+  },
+  {
+    "ticker": "006400.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 23.958041666666666,
+      "dividend": 0.0,
+      "growth": 100.0,
+      "big_call": 39.583216666666665,
+      "aaqs": 20.20402083333333,
+      "hgi": 100.0,
+      "screener_score": 26.072990368997893
+    },
+    "screener_score": 26.072990368997893,
+    "rank": -14
+  },
+  {
+    "ticker": "012330.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 40.21870883333334,
+      "dividend": 29.918571428571425,
+      "growth": 17.57142857142857,
+      "big_call": 30.334483533333334,
+      "aaqs": 37.23435441666667,
+      "hgi": 17.57142857142857,
+      "screener_score": 46.128443101692994
+    },
+    "screener_score": 46.128443101692994,
+    "rank": null
+  },
+  {
+    "ticker": "055550.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 45.103333288888884,
+      "dividend": 51.73857142857142,
+      "growth": 40.42857142857143,
+      "big_call": 45.69147617269841,
+      "aaqs": 54.701666644444444,
+      "hgi": 50.42857142857143,
+      "screener_score": 57.895995369585265
+    },
+    "screener_score": 57.895995369585265,
+    "rank": null
+  },
+  {
+    "ticker": "086790.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 44.95666666666667,
+      "dividend": 60.825714285714284,
+      "growth": 44.92857142857143,
+      "big_call": 49.70895238095238,
+      "aaqs": 54.72833333333334,
+      "hgi": 54.92857142857143,
+      "screener_score": 61.28191305095736
+    },
+    "screener_score": 61.28191305095736,
+    "rank": null
+  },
+  {
+    "ticker": "033780.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 61.797915833333334,
+      "dividend": 67.34714285714286,
+      "growth": 17.357142857142858,
+      "big_call": 50.130452047619045,
+      "aaqs": 76.77395791666666,
+      "hgi": 27.357142857142858,
+      "screener_score": 62.49571388773455
+    },
+    "screener_score": 62.49571388773455,
+    "rank": null
+  },
+  {
+    "ticker": "032830.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 53.4695835,
+      "dividend": 47.64,
+      "growth": 71.14285714285714,
+      "big_call": 57.02269054285714,
+      "aaqs": 50.759791750000005,
+      "hgi": 81.14285714285714,
+      "screener_score": 65.9596061899733
+    },
+    "screener_score": 65.9596061899733,
+    "rank": 21
+  },
+  {
+    "ticker": "017670.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 39.260583,
+      "dividend": 60.239999999999995,
+      "growth": 47.28571428571429,
+      "big_call": 47.96194748571428,
+      "aaqs": 52.6052915,
+      "hgi": 57.28571428571429,
+      "screener_score": 48.22187532921285
+    },
+    "screener_score": 48.22187532921285,
+    "rank": null
+  },
+  {
+    "ticker": "028260.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 39.872874833333334,
+      "dividend": 23.164286714285716,
+      "growth": 39.92857142857143,
+      "big_call": 34.87700737619048,
+      "aaqs": 37.46143741666667,
+      "hgi": 39.92857142857143,
+      "screener_score": 40.08397907804083
+    },
+    "screener_score": 40.08397907804083,
+    "rank": null
+  },
+  {
+    "ticker": "015760.KS",
+    "source_universes": [
+      "south-korea"
+    ],
+    "snapshot_dates": {
+      "south-korea": "2026-12-13"
+    },
+    "eligible": true,
+    "excluded_reason": null,
+    "populated_composites": 7,
+    "composite_breakdown": {
+      "quality": 19.0125005,
+      "dividend": 61.68142857142857,
+      "growth": 12.42857142857143,
+      "big_call": 29.8380002,
+      "aaqs": 39.381250249999994,
+      "hgi": 12.42857142857143,
+      "screener_score": 38.806250166666665
+    },
+    "screener_score": 38.806250166666665,
+    "rank": null
+  }
+]
