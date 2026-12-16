@@ -1,10 +1,12 @@
 ---
 # https://docs.github.com/code-security/dependabot/working-with-dependabot/dependabot-options-reference
 #
-# Two ecosystems:
+# Three ecosystems:
 # - "uv" parses pyproject.toml + uv.lock (the previous "pip" entry was a
 #   no-op for this repo since dependabot's pip ecosystem looks for
 #   requirements.txt-style files, not the uv-managed pyproject layout).
+# - "npm" parses ui/package.json + ui/package-lock.json (dev tools only;
+#   the dashboard ships no npm package).
 # - "github-actions" keeps the SHA-pinned action references in
 #   .github/workflows/ up to date with new tags. Repo rule requires
 #   full commit SHA pins, which dependabot will keep current.
@@ -30,6 +32,22 @@ updates:
         applies-to: "version-updates"
         patterns: ["*"]
       python-security:
+        applies-to: "security-updates"
+        patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/ui"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "chore(deps)"
+    labels:
+      - "dependencies"
+      - "javascript"
+    groups:
+      ui-deps:
+        applies-to: "version-updates"
+        patterns: ["*"]
+      ui-security:
         applies-to: "security-updates"
         patterns: ["*"]
   - package-ecosystem: "github-actions"
