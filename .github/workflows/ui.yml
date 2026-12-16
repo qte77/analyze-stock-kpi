@@ -35,10 +35,10 @@ jobs:
         with:
           node-version: "24"
 
-      # package-lock.json is gitignored (.gitignore), so `npm ci` isn't possible;
-      # same install as gh-pages.yaml.
+      # Installs exactly what ui/package-lock.json pins; same install as gh-pages.yaml.
+      # --ignore-scripts: no package needs its install script on Linux.
       - name: Install JS dev dependencies
-        run: npm install --no-audit --no-fund
+        run: npm ci --ignore-scripts --no-audit --no-fund
 
       - name: Lint JS + CSS (node --check + tsc JSDoc + ESLint + Prettier + stylelint)
         run: |

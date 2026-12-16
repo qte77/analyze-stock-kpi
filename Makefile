@@ -50,7 +50,7 @@ setup_lychee:  ## Install lychee link checker (override LYCHEE_URL / LYCHEE_BIN 
 
 setup_npm_tools:  ## Install npm dev tools (markdownlint-cli, typescript) + ui/ devDeps (vite, eslint, prettier, vitest)
 	npm install -gs markdownlint-cli typescript
-	npm --prefix ui install
+	npm --prefix ui ci
 	echo "markdownlint version: $$(markdownlint --version)"
 	echo "typescript version: $$(tsc --version)"
 

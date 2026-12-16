@@ -92,9 +92,8 @@ importtime/
 # Agent-managed working memory (per qte77 convention)
 MEMORY.md
 
-# Local npm install (CI uses `npx --yes`; lockfile intentionally untracked)
+# Local npm install
 node_modules/
-package-lock.json
 
 # Runtime artifacts from `make run` (per-invocation per-asset KPI snapshots).
 # The flat name is the old layout; `make run` now writes results/fundamentals/<ts>.json.
