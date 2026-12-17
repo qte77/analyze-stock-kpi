@@ -33,7 +33,7 @@ jobs:
           node-version: "24"
 
       - name: Install markdownlint-cli
-        run: npm install -g --no-audit --no-fund markdownlint-cli@0.49.1
+        run: npm install -g --ignore-scripts --no-audit --no-fund markdownlint-cli@0.49.1
 
       - name: markdownlint
         run: make lint_md
