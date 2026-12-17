@@ -10764,7 +10764,7 @@
     }
   },
   {
-    "score": 22.0571428571429,
+    "score": 24.0285714285714,
     "rating": "extreme fear",
     "timestamp": "2026-12-15T00:00:00Z",
     "subindicators": {
@@ -10784,7 +10784,7 @@
       },
       "put_call_options": {
         "rating": "extreme fear",
-        "raw_value": 0.890424312893203
+        "raw_value": 0.890424381513155
       },
       "market_volatility_vix": {
         "rating": "fear"
@@ -10798,41 +10798,41 @@
       },
       "safe_haven_demand": {
         "rating": "extreme fear",
-        "raw_value": -8.30384358805434
+        "raw_value": -8.30248426445375
       }
     }
   },
   {
-    "score": 22.0571428571429,
+    "score": 22.5714285714286,
     "rating": "extreme fear",
-    "timestamp": "2026-12-16T09:16:16Z",
+    "timestamp": "2026-12-16T23:59:53Z",
     "previous_close": 22.0857142857143,
     "previous_1_week": 27.9142857142857,
     "previous_1_month": 31.0673189823875,
     "previous_1_year": 46.4,
     "subindicators": {
       "market_momentum_sp500": {
-        "score": 1.2,
+        "score": 2.6,
         "rating": "extreme fear"
       },
       "market_momentum_sp125": {
-        "score": 1.2,
+        "score": 2.6,
         "rating": "extreme fear"
       },
       "stock_price_strength": {
-        "score": 34.4,
+        "score": 33.4,
         "rating": "fear",
-        "raw_value": -6.94716440448542
+        "raw_value": -7.16256247604926
       },
       "stock_price_breadth": {
-        "score": 43.8,
+        "score": 38.8,
         "rating": "fear",
-        "raw_value": 458.753309583204
+        "raw_value": 408.375588049305
       },
       "put_call_options": {
-        "score": 12.6,
+        "score": 9.0,
         "rating": "extreme fear",
-        "raw_value": 0.890424312893203
+        "raw_value": 0.90558217857324
       },
       "market_volatility_vix": {
         "score": 50.0,
@@ -10843,14 +10843,14 @@
         "rating": "neutral"
       },
       "junk_bond_demand": {
-        "score": 4.4,
+        "score": 10.6,
         "rating": "extreme fear",
-        "raw_value": 1.31879190623748
+        "raw_value": 1.29822942869186
       },
       "safe_haven_demand": {
-        "score": 8.0,
+        "score": 13.4,
         "rating": "extreme fear",
-        "raw_value": -8.30384358805434
+        "raw_value": -6.33119297000469
       }
     }
   }
