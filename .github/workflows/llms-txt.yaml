@@ -37,7 +37,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
 
-      - uses: qte77/gha-llms-txt-action@7cb4f03bd69a23c0e561ce76e926cadc0d3d3b9f  # v0.1.0
+      - uses: qte77/gha-llms-txt-action@777f8b582ee230c59aaaa02b3af7fdee34e41dfa  # v0.2.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           output_path: ui/public/llms.txt
