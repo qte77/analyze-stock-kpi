@@ -26,7 +26,7 @@
     "stylelint": "^18.2.0",
     "stylelint-config-recommended": "^19.1.0",
     "typescript": "^7.0.2",
-    "vite": "^8.4.3",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   }
 }
