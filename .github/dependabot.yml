@@ -12,7 +12,7 @@
 #   full commit SHA pins, which dependabot will keep current.
 #
 # Each ecosystem has two groups: the routine version-update bucket
-# (weekly, default `applies-to: version-updates`) and a dedicated
+# (monthly, default `applies-to: version-updates`) and a dedicated
 # security-update bucket (`applies-to: security-updates`, undefined
 # defaults to version-updates only — so security fixes need their own
 # group to land grouped instead of one PR per alert).
@@ -21,7 +21,7 @@ updates:
   - package-ecosystem: "uv"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     commit-message:
       prefix: "chore(deps)"
     labels:
@@ -37,7 +37,7 @@ updates:
   - package-ecosystem: "npm"
     directory: "/ui"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     commit-message:
       prefix: "chore(deps)"
     labels:
@@ -53,7 +53,7 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     commit-message:
       prefix: "chore(ci)"
     labels:
