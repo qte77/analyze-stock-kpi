@@ -2952,5 +2952,63 @@
       ]
     },
     "turnover": 0.12
+  },
+  {
+    "rank_date": "2026-12-11",
+    "trade_date": "2026-12-14",
+    "reason": "scheduled_weekly",
+    "long": {
+      "entered": [
+        {
+          "ticker": "OR.PA",
+          "rank": 22,
+          "score": 70.25085338528051
+        },
+        {
+          "ticker": "CSCO",
+          "rank": 24,
+          "score": 69.9126147959914
+        },
+        {
+          "ticker": "2603.TW",
+          "rank": 25,
+          "score": 69.52538271296235
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "FDS",
+          "rank": 26,
+          "score": 69.5031264717005
+        },
+        {
+          "ticker": "ODFL",
+          "rank": 28,
+          "score": 68.18046412100523
+        },
+        {
+          "ticker": "TSM",
+          "rank": 30,
+          "score": 67.96709971092794
+        }
+      ]
+    },
+    "short": {
+      "entered": [
+        {
+          "ticker": "CAT",
+          "rank": -23,
+          "score": 21.453884329166925
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "AIR.PA",
+          "rank": -26,
+          "score": 21.869117508321338
+        }
+      ]
+    },
+    "turnover": 0.16
   }
 ]

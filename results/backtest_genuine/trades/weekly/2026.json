@@ -2090,5 +2090,83 @@
       ]
     },
     "turnover": 0.76
+  },
+  {
+    "rank_date": "2026-12-13",
+    "trade_date": "2026-12-14",
+    "reason": "scheduled_weekly",
+    "long": {
+      "entered": [
+        {
+          "ticker": "002001.SZ",
+          "rank": 2,
+          "score": 70.7
+        },
+        {
+          "ticker": "ABBV",
+          "rank": 10,
+          "score": 65.1
+        },
+        {
+          "ticker": "TXN",
+          "rank": 25,
+          "score": 68.3
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "ALV.DE",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "G.MI",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "GILD",
+          "rank": null,
+          "score": null
+        }
+      ]
+    },
+    "short": {
+      "entered": [
+        {
+          "ticker": "6594.T",
+          "rank": -5,
+          "score": 31.7
+        },
+        {
+          "ticker": "NET",
+          "rank": -18,
+          "score": 28.0
+        },
+        {
+          "ticker": "STLAM.MI",
+          "rank": -22,
+          "score": 31.5
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "005490.KS",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "6501.T",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "AIR.PA",
+          "rank": null,
+          "score": null
+        }
+      ]
+    },
+    "turnover": 0.24
   }
 ]
