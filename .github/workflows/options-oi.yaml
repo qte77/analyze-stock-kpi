@@ -4,10 +4,10 @@
 # Writes only the derived rows (max_pain, call_wall, put_floor, pc_oi_ratio, total_oi,
 # oi_null_share per expiry kind) to results/series/options_oi/YYYY.json on the `data` branch.
 # Raw Yahoo option chains (results/prices/options/SPY/<date>.json, licensing CAUTION) never reach
-# `data`: the commit filter below matches only the series files. When the `CACHE_REPO_TOKEN` secret
-# exists they are saved to the PRIVATE repo named by `CACHE_REPO` (same wiring as
-# portfolio.yaml, #418); without it both cache steps are skipped and the raw chains are discarded
-# with the runner.
+# `data`: the commit filter below matches only the series files. When the `CACHE_REPO_TOKEN` and
+# `CACHE_REPO` secrets both exist they are saved to the PRIVATE repo named by `CACHE_REPO` (same
+# wiring as portfolio.yaml, #418); if either is missing both cache steps are skipped with a
+# warning and the raw chains are discarded with the runner.
 #
 # Schedule: 13:07 UTC on weekdays, before the US open. Checked 2026-11-23 (plan 011 row 3): the
 # scheduled run (13:16 UTC) and a dispatch at 20:34 UTC stored identical per-expiry OI, so Yahoo's

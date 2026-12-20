@@ -19,11 +19,11 @@
 # `results/prices/` local cache, which this workflow never checks out from `data` and the
 # commit filter below never matches.
 #
-# #418: when the `CACHE_REPO_TOKEN` secret is set (a fine-grained PAT with Contents read+write
-# on ONLY the PRIVATE cache repo named by the `CACHE_REPO` secret), `results/prices/` is restored from that
+# #418: when the `CACHE_REPO_TOKEN` secret (a fine-grained PAT with Contents read+write
+# on ONLY the PRIVATE cache repo named by the `CACHE_REPO` secret) and `CACHE_REPO` are both set, `results/prices/` is restored from that
 # repo before the run and the new files are pushed back after it, so statement history outlives
-# yfinance's ~4-5 FY window. Without the secret both steps are skipped and the run behaves as
-# before. Nothing from that cache ever reaches the public `data` branch.
+# yfinance's ~4-5 FY window. If either secret is missing both steps are skipped with a warning
+# and the run behaves as before. Nothing from that cache ever reaches the public `data` branch.
 #
 # Same verified-commit pattern + data-branch rationale as equity-spy.yaml (the default-branch
 # ruleset rejects direct ref updates on main even from verified API commits — `data` is

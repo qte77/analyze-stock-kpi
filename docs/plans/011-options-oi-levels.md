@@ -87,7 +87,7 @@ positioning, and the null OI share makes it noisy. No UI, no score work.
   date-sorted JSON array, same shape as `equity_spy`).
 - Raw chains (Yahoo payloads, CAUTION) are written locally to the gitignored
   `results/prices/options/SPY/<date>.json`. The workflow saves them to the private cache repo
-  a private cache repo only when `CACHE_REPO_TOKEN` exists. Otherwise they are
+  only when `CACHE_REPO_TOKEN` and `CACHE_REPO` both exist. Otherwise they are
   discarded with the runner.
 
 ## Source map
@@ -99,7 +99,7 @@ positioning, and the null OI share makes it noisy. No UI, no score work.
 | Tests to copy | `tests/test_equity_spy.py`: DataFrame helper for mocked yfinance `:82`, wrap-degrade test `:90`, merge/replace tests `:147-166`, live test marked `@pytest.mark.network` `:168` (excluded from `make test`) |
 | yfinance API | `Ticker.options` (tuple of `YYYY-MM-DD` strings), `Ticker.option_chain(expiry).calls/.puts`; `pyproject.toml:14` pins `yfinance>=1.4.1`. Check shapes with the context7 MCP, not memory |
 | Workflow to copy | `.github/workflows/equity-spy.yaml`: cron `:22`, permissions/concurrency `:25-30`, data-branch fetch `:45-51`, uv setup `:53-62`, change detection `:67-82`, verified commit via `scripts/data-branch-commit.cjs` (`run()` `:48`) `:84-101` |
-| Private cache wiring | `.github/workflows/portfolio.yaml` restore/save steps reading `CACHE_REPO_TOKEN` (PR #560; on `main` once merged). Its name is the `CACHE_REPO` secret. |
+| Private cache wiring | `.github/workflows/portfolio.yaml` restore/save steps reading `CACHE_REPO_TOKEN` (PR #560; on `main` once merged). The cache repo's name comes from the `CACHE_REPO` secret. |
 | Other data-branch crons (avoid their slots) | `fear-greed.yaml:25` 21:30 daily · `yield-curve.yaml:22` 22:30 daily · `equity-spy.yaml:22` 23:00 daily · `portfolio.yaml:31` Sat 12:00 · `demo-snapshot.yaml:44` Sun 06:15 (all UTC) |
 | Licensing rules | `docs/data-sources.md` guardrail table `:66` (header) with the SPY "CLEAR (derived-only)" row `:74` to model the OI row on; section heading `:59` lists when rows were added; [ADR-0011](../decisions/0011-equity-macro-overlay-via-spy-indexed-returns.md) |
 | ADR format + index | next number is **0015** (last: `docs/decisions/0014-current-candidates-use-live-score.md`); index table in `docs/decisions/README.md` `:20-22` |
