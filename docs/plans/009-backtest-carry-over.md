@@ -64,8 +64,8 @@ Issues [#418](https://github.com/qte77/analyze-stock-kpi/issues/418) ·
   97.7 → 98.1.
 - **What's next, in order:**
   1. #418, the private cache. All owner setup is done (2026-11-22): the private repo
-     `qte77/__analyze-stock-kpi-cache` (recreated under this name with one initial commit; the
-     old `analyze-stock-kpi-cache` was gone) and the `CACHE_REPO_TOKEN` secret, a fine-grained PAT
+     a private cache repo (recreated under this name with one initial commit; the
+     old cache repo was gone) and the `CACHE_REPO_TOKEN` and `CACHE_REPO` (owner/name) secrets, a fine-grained PAT
      with Contents read+write on only that repo (owner's choice over a deploy key). Next: run the
      backtest workflow twice by hand; done when the cache repo grows each run and series B's
      start date stops moving forward. The PAT expires: an expired token fails the run at the
