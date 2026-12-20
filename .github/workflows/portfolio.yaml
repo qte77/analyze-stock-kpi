@@ -20,7 +20,7 @@
 # commit filter below never matches.
 #
 # #418: when the `CACHE_REPO_TOKEN` secret is set (a fine-grained PAT with Contents read+write
-# on ONLY the PRIVATE repo qte77/__analyze-stock-kpi-cache), `results/prices/` is restored from that
+# on ONLY the PRIVATE cache repo named by the `CACHE_REPO` secret), `results/prices/` is restored from that
 # repo before the run and the new files are pushed back after it, so statement history outlives
 # yfinance's ~4-5 FY window. Without the secret both steps are skipped and the run behaves as
 # before. Nothing from that cache ever reaches the public `data` branch.
@@ -49,19 +49,27 @@ jobs:
     name: recompute + commit point-in-time backfill/backtest
     runs-on: ubuntu-latest
     env:
-      # Secrets can't appear in `if:`; expose only whether the token exists.
-      HAS_CACHE_TOKEN: ${{ secrets.CACHE_REPO_TOKEN != '' }}
+      # Secrets can't appear in `if:`; expose only whether the token and repo name exist.
+      HAS_CACHE_TOKEN: ${{ secrets.CACHE_REPO_TOKEN != '' && secrets.CACHE_REPO != '' }}
+      HAS_TOKEN: ${{ secrets.CACHE_REPO_TOKEN != '' }}
+      HAS_REPO: ${{ secrets.CACHE_REPO != '' }}
     steps:
       # Check out the workflow ref (main) for the current src/ layout —
       # `analyze_stock_kpi.orchestrators.longshort_backtest` lives on main only. The `data`
       # branch carries data only.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
 
+      - name: Warn when the private cache is skipped
+        if: env.HAS_CACHE_TOKEN != 'true'
+        run: |
+          [ "$HAS_TOKEN" = 'true' ] || echo "::warning::Private cache skipped: secret CACHE_REPO_TOKEN is missing or empty"
+          [ "$HAS_REPO" = 'true' ] || echo "::warning::Private cache skipped: secret CACHE_REPO is missing or empty"
+
       - name: Restore the private price/statement cache (#418)
         if: env.HAS_CACHE_TOKEN == 'true'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
-          repository: qte77/__analyze-stock-kpi-cache
+          repository: ${{ secrets.CACHE_REPO }}
           token: ${{ secrets.CACHE_REPO_TOKEN }}
           path: results/prices
 
