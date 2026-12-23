@@ -4,10 +4,10 @@
 # Writes only the derived rows (max_pain, call_wall, put_floor, pc_oi_ratio, total_oi,
 # oi_null_share per expiry kind) to results/series/options_oi/YYYY.json on the `data` branch.
 # Raw Yahoo option chains (results/prices/options/SPY/<date>.json, licensing CAUTION) never reach
-# `data`: the commit filter below matches only the series files. When the `CACHE_REPO_TOKEN` secret
-# exists they are saved to the PRIVATE repo qte77/__analyze-stock-kpi-cache (same wiring as
-# portfolio.yaml, #418); without it both cache steps are skipped and the raw chains are discarded
-# with the runner.
+# `data`: the commit filter below matches only the series files. When the `CACHE_REPO_TOKEN` and
+# `CACHE_REPO` secrets both exist they are saved to the PRIVATE repo named by `CACHE_REPO` (same
+# wiring as portfolio.yaml, #418); if either is missing both cache steps are skipped with a
+# warning and the raw chains are discarded with the runner.
 #
 # Schedule: 13:07 UTC on weekdays, before the US open. Checked 2026-11-23 (plan 011 row 3): the
 # scheduled run (13:16 UTC) and a dispatch at 20:34 UTC stored identical per-expiry OI, so Yahoo's
@@ -39,20 +39,28 @@ jobs:
     name: fetch + commit options OI levels
     runs-on: ubuntu-latest
     env:
-      # Secrets can't appear in `if:`; expose only whether the token exists.
-      HAS_CACHE_TOKEN: ${{ secrets.CACHE_REPO_TOKEN != '' }}
+      # Secrets can't appear in `if:`; expose only whether the token and repo name exist.
+      HAS_CACHE_TOKEN: ${{ secrets.CACHE_REPO_TOKEN != '' && secrets.CACHE_REPO != '' }}
+      HAS_TOKEN: ${{ secrets.CACHE_REPO_TOKEN != '' }}
+      HAS_REPO: ${{ secrets.CACHE_REPO != '' }}
     steps:
       # Check out the workflow ref (main) for the current src/ layout —
       # `analyze_stock_kpi.data_sources.options_oi` lives on main only. The `data` branch
       # carries data only.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
 
+      - name: Warn when the private cache is skipped
+        if: env.HAS_CACHE_TOKEN != 'true'
+        run: |
+          [ "$HAS_TOKEN" = 'true' ] || echo "::warning::Private cache skipped: secret CACHE_REPO_TOKEN is missing or empty"
+          [ "$HAS_REPO" = 'true' ] || echo "::warning::Private cache skipped: secret CACHE_REPO is missing or empty"
+
       # Restores raw chains into the gitignored results/prices/ (never committed to `data`).
       - name: Restore the private price/chain cache (#418)
         if: env.HAS_CACHE_TOKEN == 'true'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
-          repository: qte77/__analyze-stock-kpi-cache
+          repository: ${{ secrets.CACHE_REPO }}
           token: ${{ secrets.CACHE_REPO_TOKEN }}
           path: results/prices
 
