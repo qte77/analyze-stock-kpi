@@ -2168,5 +2168,73 @@
       ]
     },
     "turnover": 0.24
+  },
+  {
+    "rank_date": "2026-12-20",
+    "trade_date": "2026-12-21",
+    "reason": "scheduled_weekly",
+    "long": {
+      "entered": [
+        {
+          "ticker": "AMXB.MX",
+          "rank": 10,
+          "score": 65.6
+        },
+        {
+          "ticker": "AVGO",
+          "rank": 11,
+          "score": 66.8
+        },
+        {
+          "ticker": "B3SA3.SA",
+          "rank": 12,
+          "score": 65.6
+        },
+        {
+          "ticker": "TSM",
+          "rank": 23,
+          "score": 66.3
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "4452.T",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "ABBV",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "BMY",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "CS.PA",
+          "rank": null,
+          "score": null
+        }
+      ]
+    },
+    "short": {
+      "entered": [
+        {
+          "ticker": "NOW",
+          "rank": -18,
+          "score": 32.3
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "6594.T",
+          "rank": null,
+          "score": null
+        }
+      ]
+    },
+    "turnover": 0.2
   }
 ]

@@ -3010,5 +3010,93 @@
       ]
     },
     "turnover": 0.16
+  },
+  {
+    "rank_date": "2026-12-18",
+    "trade_date": "2026-12-21",
+    "reason": "scheduled_weekly",
+    "long": {
+      "entered": [
+        {
+          "ticker": "TSM",
+          "rank": 19,
+          "score": 72.93172410561819
+        },
+        {
+          "ticker": "FIX",
+          "rank": 20,
+          "score": 72.91151412155959
+        },
+        {
+          "ticker": "LSCC",
+          "rank": 22,
+          "score": 72.35270501255984
+        },
+        {
+          "ticker": "2379.TW",
+          "rank": 23,
+          "score": 72.32284071126138
+        },
+        {
+          "ticker": "FDS",
+          "rank": 25,
+          "score": 71.23589559126926
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "ABEV3.SA",
+          "rank": 26,
+          "score": 70.8364849583864
+        },
+        {
+          "ticker": "4452.T",
+          "rank": 27,
+          "score": 70.81443905431213
+        },
+        {
+          "ticker": "AI.PA",
+          "rank": 28,
+          "score": 68.92835111410811
+        },
+        {
+          "ticker": "OR.PA",
+          "rank": 31,
+          "score": 67.75718293226079
+        },
+        {
+          "ticker": "2603.TW",
+          "rank": 29,
+          "score": 68.64795581168194
+        }
+      ]
+    },
+    "short": {
+      "entered": [
+        {
+          "ticker": "AIR.PA",
+          "rank": -16,
+          "score": 20.76771875034819
+        },
+        {
+          "ticker": "SBUX",
+          "rank": -19,
+          "score": 21.1751676572903
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "CWEN",
+          "rank": -29,
+          "score": 23.381364311523324
+        },
+        {
+          "ticker": "CAT",
+          "rank": -33,
+          "score": 25.500213377739865
+        }
+      ]
+    },
+    "turnover": 0.28
   }
 ]
