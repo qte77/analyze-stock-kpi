@@ -1,0 +1,24 @@
+[
+  {
+    "date": "2027-01-01",
+    "expiry_kind": "monthly",
+    "expiry": "2027-01-15",
+    "max_pain": 725.0,
+    "call_wall": 755.0,
+    "put_floor": 535.0,
+    "pc_oi_ratio": 1.957777219424204,
+    "total_oi": 3154848,
+    "oi_null_share": 0.0
+  },
+  {
+    "date": "2027-01-01",
+    "expiry_kind": "nearest",
+    "expiry": "2027-01-04",
+    "max_pain": 734.0,
+    "call_wall": 759.0,
+    "put_floor": 725.0,
+    "pc_oi_ratio": 0.5657823909380266,
+    "total_oi": 267611,
+    "oi_null_share": 0.0
+  }
+]
