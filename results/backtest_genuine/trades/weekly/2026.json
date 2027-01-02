@@ -2236,5 +2236,51 @@
       ]
     },
     "turnover": 0.2
+  },
+  {
+    "rank_date": "2026-12-27",
+    "trade_date": "2026-12-28",
+    "reason": "scheduled_weekly",
+    "long": {
+      "entered": [
+        {
+          "ticker": "ALV.DE",
+          "rank": 9,
+          "score": 66.4
+        },
+        {
+          "ticker": "CS.PA",
+          "rank": 14,
+          "score": 66.3
+        },
+        {
+          "ticker": "ENI.MI",
+          "rank": 15,
+          "score": 65.5
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "B3SA3.SA",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "MRK",
+          "rank": null,
+          "score": null
+        },
+        {
+          "ticker": "TSM",
+          "rank": null,
+          "score": null
+        }
+      ]
+    },
+    "short": {
+      "entered": [],
+      "exited": []
+    },
+    "turnover": 0.12
   }
 ]

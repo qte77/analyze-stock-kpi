@@ -3098,5 +3098,73 @@
       ]
     },
     "turnover": 0.28
+  },
+  {
+    "rank_date": "2026-12-25",
+    "trade_date": "2026-12-28",
+    "reason": "scheduled_weekly",
+    "long": {
+      "entered": [
+        {
+          "ticker": "OR.PA",
+          "rank": 24,
+          "score": 70.76333103179319
+        },
+        {
+          "ticker": "AI.PA",
+          "rank": 25,
+          "score": 70.52697974127786
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "TSM",
+          "rank": 27,
+          "score": 70.07949071461665
+        },
+        {
+          "ticker": "FDS",
+          "rank": 28,
+          "score": 69.73329704122447
+        }
+      ]
+    },
+    "short": {
+      "entered": [
+        {
+          "ticker": "BKNG",
+          "rank": -22,
+          "score": 22.222222222222225
+        },
+        {
+          "ticker": "KR",
+          "rank": -24,
+          "score": 22.963866695031783
+        },
+        {
+          "ticker": "VALE3.SA",
+          "rank": -25,
+          "score": 23.134977250336295
+        }
+      ],
+      "exited": [
+        {
+          "ticker": "AIR.PA",
+          "rank": -26,
+          "score": 23.188822893539243
+        },
+        {
+          "ticker": "SBUX",
+          "rank": -36,
+          "score": 25.7787396053133
+        },
+        {
+          "ticker": "005380.KS",
+          "rank": -39,
+          "score": 26.65552396885808
+        }
+      ]
+    },
+    "turnover": 0.2
   }
 ]
